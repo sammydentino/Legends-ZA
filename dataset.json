@@ -1,0 +1,5550 @@
+{
+  "game_info": {
+    "title": "Pokemon Legends Z-A",
+    "release_date": "October 16, 2025",
+    "platform": [
+      "Nintendo Switch",
+      "Nintendo Switch 2"
+    ],
+    "region": "Kalos - Lumiose City",
+    "developer": "Game Freak",
+    "publisher": "The Pokemon Company",
+    "total_pokemon": 230,
+    "total_mega_evolutions": 65,
+    "total_main_missions": 42,
+    "total_side_missions": 119,
+    "total_wild_zones": 20
+  },
+  "game_mechanics": {
+    "battle_system": "Real-time battles where trainers and Pokemon move freely on the battlefield",
+    "mega_evolution": "Temporary power boost requiring Mega Ring and Mega Stone, with time limit",
+    "z_a_royale": "Competitive ranking system from Y Rank to A Rank with promotion matches",
+    "wild_zones": "20 designated areas throughout Lumiose City for catching wild Pokemon",
+    "day_night_cycle": "Certain Pokemon only appear during day or night; can advance time by resting on benches"
+  },
+  "starter_pokemon": [
+    {
+      "name": "Chikorita",
+      "type": [
+        "Grass"
+      ],
+      "pokedex_number": 1,
+      "evolves_to": "Bayleef (Level 16)",
+      "final_evolution": "Meganium (Level 32)",
+      "mega_evolution": "Mega Meganium",
+      "mega_type": [
+        "Grass",
+        "Fairy"
+      ]
+    },
+    {
+      "name": "Tepig",
+      "type": [
+        "Fire"
+      ],
+      "pokedex_number": 4,
+      "evolves_to": "Pignite (Level 17)",
+      "final_evolution": "Emboar (Level 36)",
+      "mega_evolution": "Mega Emboar",
+      "mega_type": [
+        "Fire",
+        "Fighting"
+      ]
+    },
+    {
+      "name": "Totodile",
+      "type": [
+        "Water"
+      ],
+      "pokedex_number": 7,
+      "evolves_to": "Croconaw (Level 18)",
+      "final_evolution": "Feraligatr (Level 30)",
+      "mega_evolution": "Mega Feraligatr",
+      "mega_type": [
+        "Water"
+      ]
+    }
+  ],
+  "main_missions": [
+    {
+      "number": 1,
+      "name": "Get Your Travel Bag Back",
+      "rank": "Prologue",
+      "level_range": "5-9",
+      "objective": "Chase after Pancham and retrieve your stolen travel bag",
+      "rewards": [
+        "Choose starter Pokemon"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 2,
+      "name": "Escape from the Battle Zone",
+      "rank": "Prologue",
+      "level_range": "5-9",
+      "objective": "Find your way out of the battle zone and reach Hotel Z safely",
+      "rewards": [
+        "Room at Hotel Z"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 3,
+      "name": "A New Life in Lumiose City",
+      "rank": "Prologue",
+      "level_range": "5-9",
+      "objective": "Join Team MZ and learn the basics of the city",
+      "rewards": [
+        "Team MZ Jacket",
+        "Satchel",
+        "Pokedex app"
+      ],
+      "unlocks": [
+        "Wild Zone 1"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Battling in the Z-A Royale",
+      "rank": "Prologue",
+      "level_range": "5-9",
+      "objective": "Battle trainers to earn ticket points and defeat Zach in promotion match",
+      "rewards": [
+        "Rank Y promotion"
+      ],
+      "unlocks": [
+        "Z-A Royale participation"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "The City in the Shadow of Prism Tower",
+      "rank": "Rank V",
+      "level_range": "9-25",
+      "objective": "Complete 3 required side missions and learn about Mega Evolution",
+      "rewards": [
+        "TM004 Rock Smash"
+      ],
+      "unlocks": [
+        "Side Missions system",
+        "Wild Zone 2",
+        "Wild Zone 3"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Reaching Rank X",
+      "rank": "Rank V",
+      "level_range": "9-25",
+      "objective": "Earn 3,000 ticket points and defeat Yvon",
+      "rewards": [
+        "Rank X promotion"
+      ],
+      "unlocks": [
+        "Bonus Cards",
+        "Wild Zone 5"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Reaching Rank W",
+      "rank": "Rank V",
+      "level_range": "9-25",
+      "objective": "Earn 4,000 ticket points and defeat Xavi",
+      "rewards": [
+        "Rank W promotion"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 8,
+      "name": "Reaching Rank V",
+      "rank": "Rank V",
+      "level_range": "9-25",
+      "objective": "Battle Lida and earn 5,000 ticket points to defeat Rintaro",
+      "rewards": [
+        "Rank V promotion"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 9,
+      "name": "Chase That Mysterious Pokemon",
+      "rank": "Rank V",
+      "level_range": "9-25",
+      "objective": "Follow Zygarde and defeat Rogue Mega Absol using AZ's Lucario",
+      "rewards": [
+        "Mega Ring",
+        "Absolite",
+        "Absol"
+      ],
+      "unlocks": [
+        "Mega Evolution mechanic"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "The Secrets of Mega Evolution",
+      "rank": "Rank F",
+      "level_range": "25-39",
+      "objective": "Battle rival with Mega Absol, visit Quasartico Inc., and defeat 3 Rogue Megas",
+      "rewards": [
+        "Starter Mega Stone",
+        "TM051 Safeguard"
+      ],
+      "unlocks": [
+        "Mega Stone shop",
+        "Rank F"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "A Rogue Mega Slowbro",
+      "rank": "Rank F",
+      "level_range": "25-39",
+      "objective": "Defeat Rogue Mega Slowbro in Aymlis Park, Bleu District",
+      "rewards": [
+        "Slowbronite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 12,
+      "name": "A Rogue Mega Camerupt",
+      "rank": "Rank F",
+      "level_range": "25-39",
+      "objective": "Defeat Rogue Mega Camerupt in Jaune Sector 3",
+      "rewards": [
+        "Cameruptite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 13,
+      "name": "A Rogue Mega Victreebel",
+      "rank": "Rank F",
+      "level_range": "25-39",
+      "objective": "Defeat Rogue Mega Victreebel in Magenta Sector 9",
+      "rewards": [
+        "Victreebelite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 14,
+      "name": "Reaching Rank E",
+      "rank": "Rank F",
+      "level_range": "25-39",
+      "objective": "Win Canari Quiz Whiz Contest and earn 32,000 points to defeat Canari",
+      "rewards": [
+        "Rank E promotion"
+      ],
+      "unlocks": [
+        "Wild Zone 11",
+        "Wild Zone 12"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "A Job for Team MZ",
+      "rank": "Rank E",
+      "level_range": "39-47",
+      "objective": "Investigate reports of 3 new Rogue Mega Evolutions",
+      "rewards": [],
+      "unlocks": [
+        "Roto-Glide ability"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "A Rogue Mega Beedrill",
+      "rank": "Rank E",
+      "level_range": "39-47",
+      "objective": "Defeat Rogue Mega Beedrill in Vert District Sector 5",
+      "rewards": [
+        "Beedrillite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 17,
+      "name": "A Rogue Mega Hawlucha",
+      "rank": "Rank E",
+      "level_range": "39-47",
+      "objective": "Defeat Rogue Mega Hawlucha in Magenta District Sector 3",
+      "rewards": [
+        "Hawluchanite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 18,
+      "name": "A Rogue Mega Banette",
+      "rank": "Rank E",
+      "level_range": "39-47",
+      "objective": "Defeat Rogue Mega Banette in Jaune District Sector 9",
+      "rewards": [
+        "Banettite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 19,
+      "name": "Reaching Rank D",
+      "rank": "Rank E",
+      "level_range": "39-47",
+      "objective": "Find Gwynn and earn 35,000 points to defeat Ivor",
+      "rewards": [
+        "Rank D promotion"
+      ],
+      "unlocks": [
+        "Wild Zone 13",
+        "Wild Zone 14",
+        "Wild Zone 15"
+      ]
+    },
+    {
+      "number": 20,
+      "name": "A Request from the Rust Syndicate",
+      "rank": "Rank D",
+      "level_range": "47-52",
+      "objective": "Complete tasks for the Rust Syndicate and defeat 3 Rogue Megas",
+      "rewards": [],
+      "unlocks": [
+        "Lumiose Sewers access"
+      ]
+    },
+    {
+      "number": 21,
+      "name": "A Rogue Mega Mawile",
+      "rank": "Rank D",
+      "level_range": "47-52",
+      "objective": "Defeat Rogue Mega Mawile in Magenta District",
+      "rewards": [
+        "Mawilite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 22,
+      "name": "A Rogue Mega Barbaracle",
+      "rank": "Rank D",
+      "level_range": "47-52",
+      "objective": "Defeat Rogue Mega Barbaracle in Bleu District",
+      "rewards": [
+        "Barbaraclite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 23,
+      "name": "A Rogue Mega Ampharos",
+      "rank": "Rank D",
+      "level_range": "47-52",
+      "objective": "Defeat Rogue Mega Ampharos in Rouge District",
+      "rewards": [
+        "Ampharosite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 24,
+      "name": "Reaching Rank C",
+      "rank": "Rank D",
+      "level_range": "47-52",
+      "objective": "Get Challenger's Ticket and defeat Corbeau",
+      "rewards": [
+        "Rank C promotion"
+      ],
+      "unlocks": [
+        "Wild Zone 16",
+        "Wild Zone 17"
+      ]
+    },
+    {
+      "number": 25,
+      "name": "A Showdown on the Battle Court",
+      "rank": "Rank C",
+      "level_range": "52-59",
+      "objective": "Take a break and battle on a real battle court",
+      "rewards": [],
+      "unlocks": []
+    },
+    {
+      "number": 26,
+      "name": "An Invitation from the SBC",
+      "rank": "Rank C",
+      "level_range": "52-59",
+      "objective": "Handle 3 more Rogue Mega Evolution cases",
+      "rewards": [],
+      "unlocks": []
+    },
+    {
+      "number": 27,
+      "name": "A Rogue Mega Froslass",
+      "rank": "Rank C",
+      "level_range": "52-59",
+      "objective": "Defeat Rogue Mega Froslass in Bleu District",
+      "rewards": [
+        "Froslassite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 28,
+      "name": "A Rogue Mega Altaria",
+      "rank": "Rank C",
+      "level_range": "52-59",
+      "objective": "Defeat Rogue Mega Altaria in Magenta District",
+      "rewards": [
+        "Altarianite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 29,
+      "name": "A Rogue Mega Venusaur",
+      "rank": "Rank C",
+      "level_range": "52-59",
+      "objective": "Defeat Rogue Mega Venusaur in Jaune District",
+      "rewards": [
+        "Venusaurite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 30,
+      "name": "Reaching Rank B",
+      "rank": "Rank C",
+      "level_range": "52-59",
+      "objective": "Get Challenger's Ticket and defeat Jacinthe",
+      "rewards": [
+        "Rank B promotion"
+      ],
+      "unlocks": [
+        "Wild Zone 18",
+        "Wild Zone 19"
+      ]
+    },
+    {
+      "number": 31,
+      "name": "A Summons from Vinnie",
+      "rank": "Rank B",
+      "level_range": "59-63",
+      "objective": "Handle 3 more Rogue Mega Evolution cases",
+      "rewards": [],
+      "unlocks": []
+    },
+    {
+      "number": 32,
+      "name": "A Rogue Mega Dragonite",
+      "rank": "Rank B",
+      "level_range": "59-63",
+      "objective": "Defeat Rogue Mega Dragonite in Vert District",
+      "rewards": [
+        "Dragonite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 33,
+      "name": "A Rogue Mega Tyranitar",
+      "rank": "Rank B",
+      "level_range": "59-63",
+      "objective": "Defeat Rogue Mega Tyranitar in Jaune District",
+      "rewards": [
+        "Tyranitarite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 34,
+      "name": "A Rogue Mega Starmie",
+      "rank": "Rank B",
+      "level_range": "59-63",
+      "objective": "Defeat Rogue Mega Starmie in Bleu District",
+      "rewards": [
+        "Starmite"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 35,
+      "name": "Reaching Rank A",
+      "rank": "Rank B",
+      "level_range": "59-63",
+      "objective": "Find Grisham and defeat them in promotion match",
+      "rewards": [
+        "Rank A promotion"
+      ],
+      "unlocks": []
+    },
+    {
+      "number": 36,
+      "name": "Prism Tower's Dark Turn",
+      "rank": "Rank A",
+      "level_range": "63-65",
+      "objective": "Investigate strange light at Prism Tower",
+      "rewards": [],
+      "unlocks": []
+    },
+    {
+      "number": 37,
+      "name": "Operation Protect Lumiose",
+      "rank": "Rank A",
+      "level_range": "63-65",
+      "objective": "Team up with other trainers and Zygarde to defeat Hyperrogue Ange Floette",
+      "rewards": [],
+      "unlocks": [
+        "Wild Zone 20",
+        "Post-game"
+      ]
+    },
+    {
+      "number": 38,
+      "name": "The Future of Lumiose City",
+      "rank": "Post Game",
+      "level_range": "70+",
+      "objective": "Decide what to do with your wishes from reaching Rank A",
+      "rewards": [],
+      "unlocks": [
+        "Infinite Z-A Royale"
+      ]
+    },
+    {
+      "number": 39,
+      "name": "The Infinite Z-A Royale",
+      "rank": "Post Game",
+      "level_range": "70+",
+      "objective": "Collect Challenger's Tickets for reward matches",
+      "rewards": [],
+      "unlocks": []
+    },
+    {
+      "number": 40,
+      "name": "The One That Gives",
+      "rank": "Post Game",
+      "level_range": "70+",
+      "objective": "Work with Mable to protect city from Xerneas",
+      "rewards": [],
+      "unlocks": [
+        "Xerneas encounter"
+      ]
+    },
+    {
+      "number": 41,
+      "name": "The One That Takes",
+      "rank": "Post Game",
+      "level_range": "70+",
+      "objective": "Work with Grisham and Vinnie to protect city from Yveltal",
+      "rewards": [],
+      "unlocks": [
+        "Yveltal encounter"
+      ]
+    },
+    {
+      "number": 42,
+      "name": "To Keep the World in Balance",
+      "rank": "Post Game",
+      "level_range": "70+",
+      "objective": "Challenge Zygarde in all three of its Formes",
+      "rewards": [
+        "Zygarde capture"
+      ],
+      "unlocks": []
+    }
+  ],
+  "side_missions_part1": [
+    {
+      "number": 1,
+      "name": "A Big Ol' Bunnelby",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Find and catch a large Bunnelby",
+      "rewards": [
+        "₽400",
+        "Alpha Bunnelby",
+        "Fresh Water x2"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "A Use for an Evolution Stone!",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Use an evolution stone on a Pokemon",
+      "rewards": [
+        "₽800",
+        "Heracross",
+        "Poke Ball x5",
+        "Potion x3"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Sableye in the Cemetery",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District (Wild Zone 4)",
+      "objective": "Find the ring thief in the cemetery",
+      "rewards": [
+        "₽4,000",
+        "Sableye",
+        "Revive x2"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "A Break Time Battle",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Battle Sommi",
+      "rewards": [
+        "₽1,200",
+        "Holovator access",
+        "Exp. Candy S x3",
+        "Fresh Water x1"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "I'd Like to See an Ekans!",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Magenta District",
+      "objective": "Show an Ekans to the requester",
+      "rewards": [
+        "₽500",
+        "Pecha Berry x3",
+        "Cheri Berry x3",
+        "Soda Pop x1"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Long-Range Moves Have Style",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Bleu District",
+      "objective": "Demonstrate long-range moves in battle",
+      "rewards": [
+        "₽1,000",
+        "Nugget x1"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "A Feisty Chespin",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Catch the feisty Chespin",
+      "rewards": [
+        "₽1,000",
+        "Chespin"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Get Well, Fennekin",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Magenta District",
+      "objective": "Help the sick Fennekin",
+      "rewards": [
+        "₽1,200",
+        "Fennekin"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "A Challenge from Froakie",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Jaune District",
+      "objective": "Battle and catch Froakie",
+      "rewards": [
+        "₽1,800",
+        "Froakie"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Skiddo's Fragrant Leaves",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Vert District",
+      "objective": "Collect fragrant leaves from Skiddo",
+      "rewards": [
+        "₽800",
+        "Sachet x2",
+        "Persim Berry x5"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "The Kakuna Master",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Jaune District",
+      "objective": "Battle the Kakuna enthusiast",
+      "rewards": [
+        "₽700",
+        "Silver Powder x1",
+        "Net Ball x5"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "The Many Flowers of Flabebe",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Bleu District",
+      "objective": "Find different colored Flabebe",
+      "rewards": [
+        "₽1,500",
+        "New Hair Colors",
+        "Rare Candy x1"
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Stumped at the Fountain",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Jaune District",
+      "objective": "Solve the fountain puzzle",
+      "rewards": [
+        "₽1,000",
+        "Nest Ball x3"
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Slurpuff's Cafe Visit",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Bleu District",
+      "objective": "Help Slurpuff at the cafe",
+      "rewards": [
+        "₽3,000",
+        "Whipped Dream x2"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "A Sensitive Audino",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Rouge District",
+      "objective": "Calm the sensitive Audino",
+      "rewards": [
+        "₽900",
+        "Revive x3",
+        "Super Potion x5"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "The Budew Show",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Vert District",
+      "objective": "Participate in the Budew show",
+      "rewards": [
+        "₽10,000",
+        "Miracle Seed x1"
+      ]
+    },
+    {
+      "number": 17,
+      "name": "A Shiny Mareep?",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Vert District",
+      "objective": "Find a shiny Mareep",
+      "rewards": [
+        "₽500",
+        "Shiny Mareep",
+        "Pretty Feather x3"
+      ]
+    },
+    {
+      "number": 18,
+      "name": "A Pan-tastic Pot of Tea",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Vert District",
+      "objective": "Make tea with the Pan trio",
+      "rewards": [
+        "₽1,000",
+        "HP Up x3",
+        "White Herb x1"
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Poisonous, Paralyzing Strategies",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Vert District",
+      "objective": "Learn status move strategies",
+      "rewards": [
+        "₽1,200",
+        "Potion x5",
+        "Poke Ball x3"
+      ]
+    },
+    {
+      "number": 20,
+      "name": "A Berry Clever Plan",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Jaune District",
+      "objective": "Use berries strategically",
+      "rewards": [
+        "₽900",
+        "Oran Berry x10",
+        "Exp. Candy XS x2"
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Spewpa in the Museum",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Rouge District",
+      "objective": "Find Spewpa in the museum",
+      "rewards": [
+        "₽3,000",
+        "Spewpa",
+        "Wise Glasses x1",
+        "Normal Gem x3"
+      ]
+    },
+    {
+      "number": 22,
+      "name": "A Call from Mable",
+      "unlock_requirement": "Heal at Pokemon Center during Main Mission 8",
+      "location": "Vert District",
+      "objective": "Choose a Kanto starter from Mable",
+      "rewards": [
+        "₽1,000",
+        "Bulbasaur/Squirtle/Charmander",
+        "Exp. Candy S x2"
+      ]
+    },
+    {
+      "number": 23,
+      "name": "Underneath the Holovator",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Vert District",
+      "objective": "Unlock Holovator access",
+      "rewards": [
+        "₽1,500",
+        "Holovator unlock",
+        "Soft Sand x1",
+        "Revive x1"
+      ]
+    },
+    {
+      "number": 24,
+      "name": "An Abra Playmate",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Rouge District",
+      "objective": "Find playmate for Abra",
+      "rewards": [
+        "₽300",
+        "Riolu",
+        "Exp. Candy XS x5"
+      ]
+    },
+    {
+      "number": 25,
+      "name": "Trubblesome Patrons",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Magenta District",
+      "objective": "Deal with troublesome Trubbish",
+      "rewards": [
+        "₽1,200",
+        "Friendship Checker",
+        "Dusk Ball x5"
+      ]
+    },
+    {
+      "number": 26,
+      "name": "Burn, Litleo, Burn",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Rouge District",
+      "objective": "Help Litleo practice fire moves",
+      "rewards": [
+        "₽900",
+        "Fire Stone x1",
+        "TM Will-O-Wisp x1"
+      ]
+    },
+    {
+      "number": 27,
+      "name": "Restored from a Fossil",
+      "unlock_requirement": "Unlock Main Missions 11-13",
+      "location": "Vert District",
+      "objective": "Restore and catch a fossil Pokemon",
+      "rewards": [
+        "₽2,500",
+        "Fossil Pokemon",
+        "Hard Stone x1",
+        "Kelpsy Berry x10"
+      ]
+    },
+    {
+      "number": 28,
+      "name": "Who Says Normal Is Weak?",
+      "unlock_requirement": "Unlock Main Missions 11-13",
+      "location": "Bleu District",
+      "objective": "Prove Normal-type strength",
+      "rewards": [
+        "₽3,000",
+        "Silk Scarf x1"
+      ]
+    },
+    {
+      "number": 29,
+      "name": "Full Course of Battles: One Star",
+      "unlock_requirement": "Unlock Main Missions 11-13",
+      "location": "Vert District",
+      "objective": "Complete restaurant battle challenge",
+      "rewards": [
+        "₽300",
+        "Restaurant battles unlock",
+        "Protein x2",
+        "Iron x2",
+        "TM Substitute x1"
+      ]
+    },
+    {
+      "number": 30,
+      "name": "Show Me a Mega Camerupt!",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Vert District",
+      "objective": "Show Mega Camerupt to requester",
+      "rewards": [
+        "₽1,200",
+        "New Contact Lenses",
+        "Fresh Water x2"
+      ]
+    },
+    {
+      "number": 31,
+      "name": "Show Me a Mega Sableye!",
+      "unlock_requirement": "Complete Show Me a Mega Camerupt!",
+      "location": "Vert District",
+      "objective": "Show Mega Sableye to requester",
+      "rewards": [
+        "₽3,000",
+        "New Contact Lenses",
+        "Soda Pop x2"
+      ]
+    },
+    {
+      "number": 32,
+      "name": "Show Me a Mega Medicham!",
+      "unlock_requirement": "Complete Show Me a Mega Sableye!",
+      "location": "Vert District",
+      "objective": "Show Mega Medicham to requester",
+      "rewards": [
+        "₽5,000",
+        "New Contact Lenses",
+        "Exp. Candy M x1",
+        "Lemonade x2"
+      ]
+    },
+    {
+      "number": 33,
+      "name": "Who Has the Bigger Magikarp?",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Vert District",
+      "objective": "Compare Magikarp sizes",
+      "rewards": [
+        "₽1,500",
+        "Pearl x1",
+        "Exp. Candy S x10"
+      ]
+    },
+    {
+      "number": 34,
+      "name": "Moves That Put Up a Wall",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Jaune District",
+      "objective": "Demonstrate defensive wall moves",
+      "rewards": [
+        "₽1,100",
+        "TM Reflect x1"
+      ]
+    },
+    {
+      "number": 35,
+      "name": "Guidance from a Yoga Master",
+      "unlock_requirement": "Unlock Canari Quiz Whiz Contest",
+      "location": "Jaune District",
+      "objective": "Learn from yoga master",
+      "rewards": [
+        "₽2,000",
+        "Twisted Spoon x1",
+        "Exp. Candy S x5"
+      ]
+    },
+    {
+      "number": 36,
+      "name": "Some Friendly Competition",
+      "unlock_requirement": "Unlock Canari Quiz Whiz Contest",
+      "location": "Magenta District",
+      "objective": "Compete in friendly battle",
+      "rewards": [
+        "₽3,000",
+        "Soothe Bell x1"
+      ]
+    },
+    {
+      "number": 37,
+      "name": "Binacle by the Boatload",
+      "unlock_requirement": "Unlock Canari Quiz Whiz Contest",
+      "location": "Magenta District",
+      "objective": "Catch multiple Binacle",
+      "rewards": [
+        "₽1,500",
+        "Pearl x3"
+      ]
+    },
+    {
+      "number": 38,
+      "name": "Chasing Status",
+      "unlock_requirement": "Complete Canari Quiz Whiz Contest",
+      "location": "Magenta District",
+      "objective": "Master status conditions",
+      "rewards": [
+        "₽2,500",
+        "Protein x3",
+        "Calcium x3",
+        "Power Bracer x1"
+      ]
+    },
+    {
+      "number": 39,
+      "name": "Slowpoke for Slowpoke",
+      "unlock_requirement": "Complete Canari Quiz Whiz Contest",
+      "location": "Bleu District",
+      "objective": "Trade for Galarian Slowpoke",
+      "rewards": [
+        "₽1,000",
+        "Galarian Slowpoke",
+        "Power Belt x1",
+        "Pearl x1"
+      ]
+    },
+    {
+      "number": 40,
+      "name": "A Holovator Without Power",
+      "unlock_requirement": "Complete Canari Quiz Whiz Contest",
+      "location": "Vert District",
+      "objective": "Restore power to Holovator",
+      "rewards": [
+        "₽1,700",
+        "Holovator unlock",
+        "Ultra Ball x3",
+        "Mega Shard x10"
+      ]
+    },
+    {
+      "number": 41,
+      "name": "Watch Out for Traps",
+      "unlock_requirement": "Unlock Main Missions 16-18",
+      "location": "Vert District",
+      "objective": "Learn about trap moves",
+      "rewards": [
+        "₽1,300",
+        "Super Potion x5",
+        "TM Spikes x1"
+      ]
+    },
+    {
+      "number": 42,
+      "name": "A Fan of Fairy Types",
+      "unlock_requirement": "Unlock Main Missions 16-18",
+      "location": "Jaune District",
+      "objective": "Show Fairy-type Pokemon",
+      "rewards": [
+        "₽2,400",
+        "Fairy Feather x1"
+      ]
+    },
+    {
+      "number": 43,
+      "name": "A Big Weedle Problem",
+      "unlock_requirement": "Daytime, Unlock Main Missions 16-18",
+      "location": "Magenta District",
+      "objective": "Handle Alpha Weedle problem",
+      "rewards": [
+        "₽1,500",
+        "Alpha Weedle",
+        "Sitrus Berry x5",
+        "Hondew Berry x5",
+        "Rindo Berry x5"
+      ]
+    },
+    {
+      "number": 44,
+      "name": "Vanillite's Fragrant Snow",
+      "unlock_requirement": "Main Mission 19 + Complete Side Mission 10",
+      "location": "Vert District",
+      "objective": "Collect fragrant snow from Vanillite",
+      "rewards": [
+        "₽2,500",
+        "Leaf Stone x1",
+        "Quiet Mint x3"
+      ]
+    },
+    {
+      "number": 45,
+      "name": "On Maintenance Duty",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Bleu District",
+      "objective": "Maintain Holovator system",
+      "rewards": [
+        "₽800",
+        "Holovator unlock",
+        "Serious Mint x1",
+        "Chilan Berry x10"
+      ]
+    },
+    {
+      "number": 46,
+      "name": "Pidgeot Soaring High",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Watch Pidgeot soar",
+      "rewards": [
+        "₽2,600",
+        "Repeat Ball x5",
+        "TM Fly x1"
+      ]
+    },
+    {
+      "number": 47,
+      "name": "Becoming a Furfrou Trimmer",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Learn Furfrou trimming basics",
+      "rewards": [
+        "₽800",
+        "Furfrou Trimming unlock",
+        "Revive x1",
+        "Exp. Candy S x3"
+      ]
+    },
+    {
+      "number": 48,
+      "name": "All Tied Up",
+      "unlock_requirement": "Defeat Josee in Main Mission 19",
+      "location": "Rouge District",
+      "objective": "Learn about binding moves",
+      "rewards": [
+        "₽1,500",
+        "Net Ball x10"
+      ]
+    },
+    {
+      "number": 49,
+      "name": "Hit and Heal",
+      "unlock_requirement": "Defeat Josee in Main Mission 19",
+      "location": "Rouge District",
+      "objective": "Learn HP-draining moves",
+      "rewards": [
+        "₽1,500",
+        "Big Root x1",
+        "Sitrus Berry x10"
+      ]
+    },
+    {
+      "number": 50,
+      "name": "Just a Few Questions for You...",
+      "unlock_requirement": "Night only, Defeat Josee in Main Mission 19",
+      "location": "Magenta District",
+      "objective": "Answer questions from NPC",
+      "rewards": [
+        "₽2,000",
+        "Lax Mint x3"
+      ]
+    },
+    {
+      "number": 51,
+      "name": "Floette Frolicking with Flowers",
+      "unlock_requirement": "Defeat Canari + Complete Side Mission 12",
+      "location": "Bleu District",
+      "objective": "Find Floette with different flowers",
+      "rewards": [
+        "₽2,500",
+        "New Hair Colors"
+      ]
+    },
+    {
+      "number": 52,
+      "name": "Numel Frozen Solid",
+      "unlock_requirement": "Defeat Canari in Main Mission 19",
+      "location": "Bleu District",
+      "objective": "Help frozen Numel",
+      "rewards": [
+        "₽900",
+        "Ice Heal x3"
+      ]
+    },
+    {
+      "number": 53,
+      "name": "The Most Electrifying Eelektrik",
+      "unlock_requirement": "Defeat Canari in Main Mission 19",
+      "location": "Bleu District",
+      "objective": "Find electrifying Eelektrik",
+      "rewards": [
+        "₽1,800",
+        "Thunder Stone x1",
+        "Calcium x1"
+      ]
+    },
+    {
+      "number": 54,
+      "name": "Get ENERGIZED!",
+      "unlock_requirement": "Defeat Gwynn in Main Mission 19",
+      "location": "Magenta District",
+      "objective": "Learn about energy-boosting items",
+      "rewards": [
+        "₽3,000",
+        "Scope Lens x1",
+        "Ultra Ball x3"
+      ]
+    },
+    {
+      "number": 55,
+      "name": "Carvanha, Menace of the Deep!",
+      "unlock_requirement": "Defeat Gwynn in Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Catch menacing Carvanha",
+      "rewards": [
+        "₽1,800",
+        "Dive Ball x3"
+      ]
+    },
+    {
+      "number": 56,
+      "name": "We'll Just Muscle Our Way Through",
+      "unlock_requirement": "Defeat Gwynn in Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Unlock another Holovator",
+      "rewards": [
+        "₽900",
+        "Holovator unlock",
+        "Muscle Band x1"
+      ]
+    },
+    {
+      "number": 57,
+      "name": "The Camerupt Entrepreneur",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Help Camerupt businessman",
+      "rewards": [
+        "₽4,500",
+        "Sewer Entrance unlock",
+        "Fire Stone x1",
+        "Charcoal x1"
+      ]
+    },
+    {
+      "number": 58,
+      "name": "Better to Detect Than to Protect",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Learn about Detect move",
+      "rewards": [
+        "₽1,500",
+        "Black Belt x1",
+        "Exp. Candy M x3"
+      ]
+    },
+    {
+      "number": 59,
+      "name": "A Rematch with Hawlucha!",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Magenta District",
+      "objective": "Rematch against Hawlucha",
+      "rewards": [
+        "₽2,500",
+        "Focus Sash x1",
+        "Coba Berry x5"
+      ]
+    },
+    {
+      "number": 60,
+      "name": "Full Course of Battles: Two Stars",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Rouge District",
+      "objective": "Complete 2-star restaurant challenge",
+      "rewards": [
+        "₽1,000",
+        "Restaurant Le Yeah battles",
+        "Calcium x3",
+        "Zinc x3",
+        "TM Whirlwind x1"
+      ]
+    }
+  ],
+  "side_missions_part2": [
+    {
+      "number": 61,
+      "name": "My Favorite Holovator",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Unlock favorite Holovator",
+      "rewards": [
+        "₽2,000",
+        "Holovator unlock",
+        "Poison Barb x1",
+        "Mega Shard x20"
+      ]
+    },
+    {
+      "number": 62,
+      "name": "Becoming a Pro Furfrou Trimmer",
+      "unlock_requirement": "Progress Main Mission 20 + Complete Side Mission 47",
+      "location": "Jaune District",
+      "objective": "Master pro Furfrou trimming",
+      "rewards": [
+        "₽1,600",
+        "New Furfrou trim styles",
+        "Revive x3",
+        "Exp. Candy M x3"
+      ]
+    },
+    {
+      "number": 63,
+      "name": "An Extra-Large Gogoat",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Magenta District",
+      "objective": "Find extra-large Gogoat",
+      "rewards": [
+        "₽8,000",
+        "Carbos x10"
+      ]
+    },
+    {
+      "number": 64,
+      "name": "Let It Rain, Let It Pour",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Rouge District",
+      "objective": "Experience rainy weather",
+      "rewards": [
+        "₽2,000",
+        "Mystic Water x1",
+        "Fresh Water x3"
+      ]
+    },
+    {
+      "number": 65,
+      "name": "Apartment Block Eeriness",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Rouge District",
+      "objective": "Investigate eerie apartment",
+      "rewards": [
+        "₽4,000",
+        "Magnet x1",
+        "Wacan Berry x5"
+      ]
+    },
+    {
+      "number": 66,
+      "name": "Investigating with Shuppet",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Investigate with Shuppet's help",
+      "rewards": [
+        "₽3,000"
+      ]
+    },
+    {
+      "number": 67,
+      "name": "Sylveon the Soother",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Vert District",
+      "objective": "Soothe with Sylveon",
+      "rewards": [
+        "₽2,700",
+        "Shell Bell x1",
+        "Hondew Berry x5"
+      ]
+    },
+    {
+      "number": 68,
+      "name": "The Best Use of Leftovers",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Vert District",
+      "objective": "Learn about Leftovers item",
+      "rewards": [
+        "₽1,500",
+        "Leftovers x1"
+      ]
+    },
+    {
+      "number": 69,
+      "name": "A Sky Battle, for Old Times' Sake",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Magenta District",
+      "objective": "Participate in sky battle",
+      "rewards": [
+        "₽3,900",
+        "Sharp Beak x1",
+        "Power Anklet x1"
+      ]
+    },
+    {
+      "number": 70,
+      "name": "Who's the Strongest, Huh?!",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Bleu District",
+      "objective": "Prove who is strongest",
+      "rewards": [
+        "₽2,000",
+        "Black Glasses x1",
+        "Focus Band x1"
+      ]
+    },
+    {
+      "number": 71,
+      "name": "The Burning Gaze of Watchog",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Magenta District",
+      "objective": "Face Watchog's burning gaze",
+      "rewards": [
+        "₽1,200",
+        "Holovator unlock",
+        "Assault Vest x1",
+        "Full Heal x3"
+      ]
+    },
+    {
+      "number": 72,
+      "name": "Find My Galarian Stunfisk!",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Saison Canal",
+      "objective": "Find lost Galarian Stunfisk",
+      "rewards": [
+        "₽800",
+        "Galarian Stunfisk",
+        "Max Revive x1",
+        "Power Weight x1"
+      ]
+    },
+    {
+      "number": 73,
+      "name": "Full Course of Battles: High Rolling",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Rouge District",
+      "objective": "Complete high-stakes restaurant challenge",
+      "rewards": [
+        "₽1,500",
+        "Sushi High Roller battles",
+        "Qualot Berry x10",
+        "Grepa Berry x10",
+        "Kelpsy Berry x10"
+      ]
+    },
+    {
+      "number": 74,
+      "name": "Delibird Gets in a Flap",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Vert District",
+      "objective": "Help flapping Delibird",
+      "rewards": [
+        "₽500",
+        "Seed of Mastery x5"
+      ]
+    },
+    {
+      "number": 75,
+      "name": "Some Unusual Pokemon",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Vert District",
+      "objective": "Find unusual Pokemon",
+      "rewards": [
+        "₽3,200",
+        "Galarica Wreath x1",
+        "Galarica Cuff x1"
+      ]
+    },
+    {
+      "number": 76,
+      "name": "Let's Learn About Mega Evolution!",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Rouge District",
+      "objective": "Learn more about Mega Evolution",
+      "rewards": [
+        "₽500",
+        "Mega Shard x100"
+      ]
+    },
+    {
+      "number": 77,
+      "name": "Catch Mawile If You Can",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Magenta District",
+      "objective": "Catch elusive Mawile",
+      "rewards": [
+        "₽1,900",
+        "Mawile",
+        "Ultra Ball x20"
+      ]
+    },
+    {
+      "number": 78,
+      "name": "Inkay's Fragrant Ink",
+      "unlock_requirement": "Progress Main Mission 26 + Complete Side Mission 44",
+      "location": "Vert District",
+      "objective": "Collect fragrant ink from Inkay",
+      "rewards": [
+        "₽2,000",
+        "Big Pearl x3"
+      ]
+    },
+    {
+      "number": 79,
+      "name": "A Fateful Swing of a Metronome",
+      "unlock_requirement": "Defeat Asami in Main Mission 26",
+      "location": "Jaune District",
+      "objective": "Experience Metronome chaos",
+      "rewards": [
+        "₽1,400",
+        "Metronome x1"
+      ]
+    },
+    {
+      "number": 80,
+      "name": "A Shocking Territorial Dispute",
+      "unlock_requirement": "Defeat Asami in Main Mission 26",
+      "location": "Jaune District",
+      "objective": "Resolve Electric-type dispute",
+      "rewards": [
+        "₽3,500",
+        "Holovator unlock",
+        "Quick Ball x4",
+        "Lumiose Galette x1"
+      ]
+    },
+    {
+      "number": 81,
+      "name": "Pancham the Courier",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Vert District",
+      "objective": "Help Pancham with deliveries",
+      "rewards": [
+        "₽1,200",
+        "Lumiose Galette x2"
+      ]
+    },
+    {
+      "number": 82,
+      "name": "Clauncher Launching Water Gun",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Jaune District",
+      "objective": "Watch Clauncher's water gun",
+      "rewards": [
+        "₽1,500",
+        "Pearl x3",
+        "Big Pearl x1"
+      ]
+    },
+    {
+      "number": 83,
+      "name": "Honedge's Cutting Edge",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Rouge District",
+      "objective": "Test Honedge's blade",
+      "rewards": [
+        "₽1,000",
+        "Dusk Stone x1",
+        "Hyper Potion x2"
+      ]
+    },
+    {
+      "number": 84,
+      "name": "Strike First to Make 'Em Flinch!",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Magenta District",
+      "objective": "Learn flinching strategies",
+      "rewards": [
+        "₽2,800",
+        "King's Rock x1"
+      ]
+    },
+    {
+      "number": 85,
+      "name": "Follow Litwick!",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Magenta District",
+      "objective": "Follow Litwick through area",
+      "rewards": [
+        "₽1,300",
+        "Life Orb x1"
+      ]
+    },
+    {
+      "number": 86,
+      "name": "Who Messed Up the Garden?",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Bleu District",
+      "objective": "Investigate garden vandalism",
+      "rewards": [
+        "₽2,000",
+        "Weakness Policy x1",
+        "Adamant Mint x3"
+      ]
+    },
+    {
+      "number": 87,
+      "name": "Becoming a Peerless Furfrou Trimmer",
+      "unlock_requirement": "Main Mission 30 + Complete Side Mission 62",
+      "location": "Jaune District",
+      "objective": "Achieve peerless trimming mastery",
+      "rewards": [
+        "₽2,400",
+        "New Furfrou trim styles",
+        "Max Revive x1",
+        "Exp. Candy L x2"
+      ]
+    },
+    {
+      "number": 88,
+      "name": "The Nervous Novice Cabbie",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Rouge District",
+      "objective": "Help nervous taxi driver",
+      "rewards": [
+        "₽4,500",
+        "Swift Feather x10",
+        "TM Agility x1"
+      ]
+    },
+    {
+      "number": 89,
+      "name": "Up, Up, and Away After Emolga!",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Jaune District",
+      "objective": "Chase flying Emolga",
+      "rewards": [
+        "₽2,000",
+        "Kelpsy Berry x8",
+        "Pomeg Berry x8",
+        "Tamato Berry x8"
+      ]
+    },
+    {
+      "number": 90,
+      "name": "Froslass's Unfinished Business",
+      "unlock_requirement": "Complete Side Mission 61 + Main Mission 30",
+      "location": "Bleu District",
+      "objective": "Help Froslass complete task",
+      "rewards": [
+        "₽400",
+        "Dawn Stone x1"
+      ]
+    },
+    {
+      "number": 91,
+      "name": "Dragon You Into Battle",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Vert District",
+      "objective": "Battle with Dragon-types",
+      "rewards": [
+        "₽5,000",
+        "Dragon Fang x1",
+        "Haban Berry x5"
+      ]
+    },
+    {
+      "number": 92,
+      "name": "The Beldum Blockade",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Bleu District",
+      "objective": "Clear Beldum blockade",
+      "rewards": [
+        "₽3,000",
+        "Holovator unlock",
+        "Rocky Helmet x1",
+        "Full Restore x1"
+      ]
+    },
+    {
+      "number": 93,
+      "name": "Finding a Place for Heliolisk",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Bleu District",
+      "objective": "Find home for Heliolisk",
+      "rewards": [
+        "₽4,000",
+        "Sun Stone x1"
+      ]
+    },
+    {
+      "number": 94,
+      "name": "Full Course of Battles: Three Stars",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Rouge District",
+      "objective": "Complete 3-star restaurant challenge",
+      "rewards": [
+        "₽2,000",
+        "Restaurant Le Wow battles",
+        "HP Up x5",
+        "Carbos x5",
+        "TM Knock Off x1"
+      ]
+    },
+    {
+      "number": 95,
+      "name": "A Haunting Experience",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Jaune District",
+      "objective": "Experience ghost haunting",
+      "rewards": [
+        "₽4,444",
+        "Spell Tag x1"
+      ]
+    },
+    {
+      "number": 96,
+      "name": "Let Us Battle...Artistically",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Rouge District",
+      "objective": "Artistic Pokemon battle",
+      "rewards": [
+        "₽1,900",
+        "Bottle Cap x2",
+        "TM Self-Destruct x1"
+      ]
+    },
+    {
+      "number": 97,
+      "name": "Stop the Runaway Whirlipede!",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Magenta District",
+      "objective": "Stop runaway Whirlipede",
+      "rewards": [
+        "₽3,900",
+        "Repeat Ball x3",
+        "Quick Ball x3"
+      ]
+    },
+    {
+      "number": 98,
+      "name": "Jumbo Variety Pumpkaboo",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Jaune District",
+      "objective": "Find different sized Pumpkaboo",
+      "rewards": [
+        "₽6,000",
+        "Seed of Mastery x5"
+      ]
+    },
+    {
+      "number": 99,
+      "name": "Pleasing Aron's Palate",
+      "unlock_requirement": "Talk to Emma in Main Mission 35",
+      "location": "Vert District",
+      "objective": "Feed Aron properly",
+      "rewards": [
+        "₽3,500",
+        "Zinc x5",
+        "Power Band x1"
+      ]
+    },
+    {
+      "number": 100,
+      "name": "Starmie on High",
+      "unlock_requirement": "Daytime, Talk to Emma in Main Mission 35",
+      "location": "Magenta District",
+      "objective": "Find Starmie on high ground",
+      "rewards": [
+        "₽2,800",
+        "Eviolite x1",
+        "Big Pearl x1"
+      ]
+    },
+    {
+      "number": 101,
+      "name": "Steadfast as Steel",
+      "unlock_requirement": "Talk to Emma in Main Mission 35",
+      "location": "Bleu District",
+      "objective": "Battle with Steel-types",
+      "rewards": [
+        "₽3,000",
+        "Metal Coat x1"
+      ]
+    },
+    {
+      "number": 102,
+      "name": "A Chilling Challenge",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Bleu District",
+      "objective": "Ice-type battle challenge",
+      "rewards": [
+        "₽4,200",
+        "Never-Melt Ice x1",
+        "Ice Stone x1"
+      ]
+    },
+    {
+      "number": 103,
+      "name": "Facing the Furfrou League",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Jaune District",
+      "objective": "Battle Furfrou trainers",
+      "rewards": [
+        "₽30,000",
+        "Gold Bottle Cap x1"
+      ]
+    },
+    {
+      "number": 104,
+      "name": "Abuzz About Bug Types",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Rouge District",
+      "objective": "Battle with Bug-types",
+      "rewards": [
+        "₽2,500",
+        "Scope Lens x1"
+      ]
+    },
+    {
+      "number": 105,
+      "name": "Trevenant, the Haunted Elder Tree!",
+      "unlock_requirement": "Talk to AZ in Main Mission 35 + Complete Side Mission 55",
+      "location": "Rouge District",
+      "objective": "Face the haunted Trevenant",
+      "rewards": [
+        "₽4,800",
+        "Dusk Ball x3",
+        "Soda Pop x1"
+      ]
+    },
+    {
+      "number": 106,
+      "name": "Klefki's Lost Key",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Rouge District",
+      "objective": "Find Klefki's lost key",
+      "rewards": [
+        "₽5,000",
+        "Nugget x1"
+      ]
+    },
+    {
+      "number": 107,
+      "name": "The World's Greatest Pikachu!",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Rouge District",
+      "objective": "Battle the greatest Pikachu",
+      "rewards": [
+        "₽700",
+        "Exp. Candy L x3",
+        "Light Ball x1"
+      ]
+    },
+    {
+      "number": 108,
+      "name": "Alola, Raichu!",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Magenta District",
+      "objective": "Meet Alolan Raichu",
+      "rewards": [
+        "₽500",
+        "Alolan Raichu",
+        "Tamato Berry x10",
+        "Pomeg Berry x10"
+      ]
+    },
+    {
+      "number": 109,
+      "name": "Wondrous Self-Healing Pokemon",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Vert District",
+      "objective": "Study self-healing Pokemon",
+      "rewards": [
+        "₽4,500",
+        "Full Restore x5",
+        "Max Revive x2",
+        "Lucky Egg x1"
+      ]
+    },
+    {
+      "number": 110,
+      "name": "A Tune That Beckons Doom",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Rouge District",
+      "objective": "Hear the dooming tune",
+      "rewards": [
+        "₽3,400",
+        "Kasib Berry x5"
+      ]
+    },
+    {
+      "number": 111,
+      "name": "My Adorable, Adorable Babies",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Vert District",
+      "objective": "Help with baby Pokemon",
+      "rewards": [
+        "₽20,000",
+        "Moomoo Milk x12"
+      ]
+    },
+    {
+      "number": 112,
+      "name": "Exploring the Scents of Spritzee",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Magenta District",
+      "objective": "Explore Spritzee's scents",
+      "rewards": [
+        "₽4,000",
+        "Modest Mint x3",
+        "Exp. Candy L x1"
+      ]
+    },
+    {
+      "number": 113,
+      "name": "Bergmite sur un Avalugg",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Bleu District",
+      "objective": "Find Bergmite on Avalugg",
+      "rewards": [
+        "₽5,000",
+        "Exp. Candy L x4"
+      ]
+    },
+    {
+      "number": 114,
+      "name": "A Feather from Skarmory",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Vert District",
+      "objective": "Collect Skarmory feather",
+      "rewards": [
+        "₽3,500",
+        "Metal Coat x1",
+        "Babiri Berry x3"
+      ]
+    },
+    {
+      "number": 115,
+      "name": "Tyrantrum's Furious Jaws!",
+      "unlock_requirement": "Main Mission 38 + Complete Side Mission 105",
+      "location": "Rouge District",
+      "objective": "Witness Tyrantrum's power",
+      "rewards": [
+        "₽5,000",
+        "Protein x10"
+      ]
+    },
+    {
+      "number": 116,
+      "name": "Show the Power of Aurorus!",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Bleu District",
+      "objective": "Battle with only Aurorus",
+      "rewards": [
+        "₽1,000",
+        "Rare Candy x3",
+        "Lemonade x1"
+      ]
+    },
+    {
+      "number": 117,
+      "name": "Josee's Training",
+      "unlock_requirement": "Main Mission 39",
+      "location": "Jaune District",
+      "objective": "Train with Josee",
+      "rewards": [
+        "₽1,500",
+        "Expert Belt x1",
+        "Seed of Mastery x10"
+      ]
+    },
+    {
+      "number": 118,
+      "name": "Goodbye, Gengar",
+      "unlock_requirement": "Main Mission 39 + Complete Side Mission 117",
+      "location": "Bleu District",
+      "objective": "Say goodbye to Gengar with Gwynn",
+      "rewards": [
+        "₽4,000",
+        "Exp. Candy L x2",
+        "Exp. Candy XL x1"
+      ]
+    },
+    {
+      "number": 119,
+      "name": "Le Super-Tournoi de Jacinthe O",
+      "unlock_requirement": "Complete 20 Reward Matches in Infinite Z-A Royale",
+      "location": "Rouge District",
+      "objective": "Ultimate tournament against Jacinthe",
+      "rewards": [
+        "₽300,000",
+        "Luxury Ball x30"
+      ]
+    }
+  ],
+  "side_missions": [
+    {
+      "number": 1,
+      "name": "A Big Ol' Bunnelby",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Find and catch a large Bunnelby",
+      "rewards": [
+        "₽400",
+        "Alpha Bunnelby",
+        "Fresh Water x2"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "A Use for an Evolution Stone!",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Use an evolution stone on a Pokemon",
+      "rewards": [
+        "₽800",
+        "Heracross",
+        "Poke Ball x5",
+        "Potion x3"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Sableye in the Cemetery",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District (Wild Zone 4)",
+      "objective": "Find the ring thief in the cemetery",
+      "rewards": [
+        "₽4,000",
+        "Sableye",
+        "Revive x2"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "A Break Time Battle",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Battle Sommi",
+      "rewards": [
+        "₽1,200",
+        "Holovator access",
+        "Exp. Candy S x3",
+        "Fresh Water x1"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "I'd Like to See an Ekans!",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Magenta District",
+      "objective": "Show an Ekans to the requester",
+      "rewards": [
+        "₽500",
+        "Pecha Berry x3",
+        "Cheri Berry x3",
+        "Soda Pop x1"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Long-Range Moves Have Style",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Bleu District",
+      "objective": "Demonstrate long-range moves in battle",
+      "rewards": [
+        "₽1,000",
+        "Nugget x1"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "A Feisty Chespin",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Rouge District",
+      "objective": "Catch the feisty Chespin",
+      "rewards": [
+        "₽1,000",
+        "Chespin"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Get Well, Fennekin",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Magenta District",
+      "objective": "Help the sick Fennekin",
+      "rewards": [
+        "₽1,200",
+        "Fennekin"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "A Challenge from Froakie",
+      "unlock_requirement": "Complete Main Mission 5",
+      "location": "Jaune District",
+      "objective": "Battle and catch Froakie",
+      "rewards": [
+        "₽1,800",
+        "Froakie"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Skiddo's Fragrant Leaves",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Vert District",
+      "objective": "Collect fragrant leaves from Skiddo",
+      "rewards": [
+        "₽800",
+        "Sachet x2",
+        "Persim Berry x5"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "The Kakuna Master",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Jaune District",
+      "objective": "Battle the Kakuna enthusiast",
+      "rewards": [
+        "₽700",
+        "Silver Powder x1",
+        "Net Ball x5"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "The Many Flowers of Flabebe",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Bleu District",
+      "objective": "Find different colored Flabebe",
+      "rewards": [
+        "₽1,500",
+        "New Hair Colors",
+        "Rare Candy x1"
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Stumped at the Fountain",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Jaune District",
+      "objective": "Solve the fountain puzzle",
+      "rewards": [
+        "₽1,000",
+        "Nest Ball x3"
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Slurpuff's Cafe Visit",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Bleu District",
+      "objective": "Help Slurpuff at the cafe",
+      "rewards": [
+        "₽3,000",
+        "Whipped Dream x2"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "A Sensitive Audino",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Rouge District",
+      "objective": "Calm the sensitive Audino",
+      "rewards": [
+        "₽900",
+        "Revive x3",
+        "Super Potion x5"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "The Budew Show",
+      "unlock_requirement": "Complete Main Mission 6",
+      "location": "Vert District",
+      "objective": "Participate in the Budew show",
+      "rewards": [
+        "₽10,000",
+        "Miracle Seed x1"
+      ]
+    },
+    {
+      "number": 17,
+      "name": "A Shiny Mareep?",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Vert District",
+      "objective": "Find a shiny Mareep",
+      "rewards": [
+        "₽500",
+        "Shiny Mareep",
+        "Pretty Feather x3"
+      ]
+    },
+    {
+      "number": 18,
+      "name": "A Pan-tastic Pot of Tea",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Vert District",
+      "objective": "Make tea with the Pan trio",
+      "rewards": [
+        "₽1,000",
+        "HP Up x3",
+        "White Herb x1"
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Poisonous, Paralyzing Strategies",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Vert District",
+      "objective": "Learn status move strategies",
+      "rewards": [
+        "₽1,200",
+        "Potion x5",
+        "Poke Ball x3"
+      ]
+    },
+    {
+      "number": 20,
+      "name": "A Berry Clever Plan",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Jaune District",
+      "objective": "Use berries strategically",
+      "rewards": [
+        "₽900",
+        "Oran Berry x10",
+        "Exp. Candy XS x2"
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Spewpa in the Museum",
+      "unlock_requirement": "Battle Lida in Main Mission 8",
+      "location": "Rouge District",
+      "objective": "Find Spewpa in the museum",
+      "rewards": [
+        "₽3,000",
+        "Spewpa",
+        "Wise Glasses x1",
+        "Normal Gem x3"
+      ]
+    },
+    {
+      "number": 22,
+      "name": "A Call from Mable",
+      "unlock_requirement": "Heal at Pokemon Center during Main Mission 8",
+      "location": "Vert District",
+      "objective": "Choose a Kanto starter from Mable",
+      "rewards": [
+        "₽1,000",
+        "Bulbasaur/Squirtle/Charmander",
+        "Exp. Candy S x2"
+      ]
+    },
+    {
+      "number": 23,
+      "name": "Underneath the Holovator",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Vert District",
+      "objective": "Unlock Holovator access",
+      "rewards": [
+        "₽1,500",
+        "Holovator unlock",
+        "Soft Sand x1",
+        "Revive x1"
+      ]
+    },
+    {
+      "number": 24,
+      "name": "An Abra Playmate",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Rouge District",
+      "objective": "Find playmate for Abra",
+      "rewards": [
+        "₽300",
+        "Riolu",
+        "Exp. Candy XS x5"
+      ]
+    },
+    {
+      "number": 25,
+      "name": "Trubblesome Patrons",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Magenta District",
+      "objective": "Deal with troublesome Trubbish",
+      "rewards": [
+        "₽1,200",
+        "Friendship Checker",
+        "Dusk Ball x5"
+      ]
+    },
+    {
+      "number": 26,
+      "name": "Burn, Litleo, Burn",
+      "unlock_requirement": "Battle rival in Main Mission 10",
+      "location": "Rouge District",
+      "objective": "Help Litleo practice fire moves",
+      "rewards": [
+        "₽900",
+        "Fire Stone x1",
+        "TM Will-O-Wisp x1"
+      ]
+    },
+    {
+      "number": 27,
+      "name": "Restored from a Fossil",
+      "unlock_requirement": "Unlock Main Missions 11-13",
+      "location": "Vert District",
+      "objective": "Restore and catch a fossil Pokemon",
+      "rewards": [
+        "₽2,500",
+        "Fossil Pokemon",
+        "Hard Stone x1",
+        "Kelpsy Berry x10"
+      ]
+    },
+    {
+      "number": 28,
+      "name": "Who Says Normal Is Weak?",
+      "unlock_requirement": "Unlock Main Missions 11-13",
+      "location": "Bleu District",
+      "objective": "Prove Normal-type strength",
+      "rewards": [
+        "₽3,000",
+        "Silk Scarf x1"
+      ]
+    },
+    {
+      "number": 29,
+      "name": "Full Course of Battles: One Star",
+      "unlock_requirement": "Unlock Main Missions 11-13",
+      "location": "Vert District",
+      "objective": "Complete restaurant battle challenge",
+      "rewards": [
+        "₽300",
+        "Restaurant battles unlock",
+        "Protein x2",
+        "Iron x2",
+        "TM Substitute x1"
+      ]
+    },
+    {
+      "number": 30,
+      "name": "Show Me a Mega Camerupt!",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Vert District",
+      "objective": "Show Mega Camerupt to requester",
+      "rewards": [
+        "₽1,200",
+        "New Contact Lenses",
+        "Fresh Water x2"
+      ]
+    },
+    {
+      "number": 31,
+      "name": "Show Me a Mega Sableye!",
+      "unlock_requirement": "Complete Show Me a Mega Camerupt!",
+      "location": "Vert District",
+      "objective": "Show Mega Sableye to requester",
+      "rewards": [
+        "₽3,000",
+        "New Contact Lenses",
+        "Soda Pop x2"
+      ]
+    },
+    {
+      "number": 32,
+      "name": "Show Me a Mega Medicham!",
+      "unlock_requirement": "Complete Show Me a Mega Sableye!",
+      "location": "Vert District",
+      "objective": "Show Mega Medicham to requester",
+      "rewards": [
+        "₽5,000",
+        "New Contact Lenses",
+        "Exp. Candy M x1",
+        "Lemonade x2"
+      ]
+    },
+    {
+      "number": 33,
+      "name": "Who Has the Bigger Magikarp?",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Vert District",
+      "objective": "Compare Magikarp sizes",
+      "rewards": [
+        "₽1,500",
+        "Pearl x1",
+        "Exp. Candy S x10"
+      ]
+    },
+    {
+      "number": 34,
+      "name": "Moves That Put Up a Wall",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Jaune District",
+      "objective": "Demonstrate defensive wall moves",
+      "rewards": [
+        "₽1,100",
+        "TM Reflect x1"
+      ]
+    },
+    {
+      "number": 35,
+      "name": "Guidance from a Yoga Master",
+      "unlock_requirement": "Unlock Canari Quiz Whiz Contest",
+      "location": "Jaune District",
+      "objective": "Learn from yoga master",
+      "rewards": [
+        "₽2,000",
+        "Twisted Spoon x1",
+        "Exp. Candy S x5"
+      ]
+    },
+    {
+      "number": 36,
+      "name": "Some Friendly Competition",
+      "unlock_requirement": "Unlock Canari Quiz Whiz Contest",
+      "location": "Magenta District",
+      "objective": "Compete in friendly battle",
+      "rewards": [
+        "₽3,000",
+        "Soothe Bell x1"
+      ]
+    },
+    {
+      "number": 37,
+      "name": "Binacle by the Boatload",
+      "unlock_requirement": "Unlock Canari Quiz Whiz Contest",
+      "location": "Magenta District",
+      "objective": "Catch multiple Binacle",
+      "rewards": [
+        "₽1,500",
+        "Pearl x3"
+      ]
+    },
+    {
+      "number": 38,
+      "name": "Chasing Status",
+      "unlock_requirement": "Complete Canari Quiz Whiz Contest",
+      "location": "Magenta District",
+      "objective": "Master status conditions",
+      "rewards": [
+        "₽2,500",
+        "Protein x3",
+        "Calcium x3",
+        "Power Bracer x1"
+      ]
+    },
+    {
+      "number": 39,
+      "name": "Slowpoke for Slowpoke",
+      "unlock_requirement": "Complete Canari Quiz Whiz Contest",
+      "location": "Bleu District",
+      "objective": "Trade for Galarian Slowpoke",
+      "rewards": [
+        "₽1,000",
+        "Galarian Slowpoke",
+        "Power Belt x1",
+        "Pearl x1"
+      ]
+    },
+    {
+      "number": 40,
+      "name": "A Holovator Without Power",
+      "unlock_requirement": "Complete Canari Quiz Whiz Contest",
+      "location": "Vert District",
+      "objective": "Restore power to Holovator",
+      "rewards": [
+        "₽1,700",
+        "Holovator unlock",
+        "Ultra Ball x3",
+        "Mega Shard x10"
+      ]
+    },
+    {
+      "number": 41,
+      "name": "Watch Out for Traps",
+      "unlock_requirement": "Unlock Main Missions 16-18",
+      "location": "Vert District",
+      "objective": "Learn about trap moves",
+      "rewards": [
+        "₽1,300",
+        "Super Potion x5",
+        "TM Spikes x1"
+      ]
+    },
+    {
+      "number": 42,
+      "name": "A Fan of Fairy Types",
+      "unlock_requirement": "Unlock Main Missions 16-18",
+      "location": "Jaune District",
+      "objective": "Show Fairy-type Pokemon",
+      "rewards": [
+        "₽2,400",
+        "Fairy Feather x1"
+      ]
+    },
+    {
+      "number": 43,
+      "name": "A Big Weedle Problem",
+      "unlock_requirement": "Daytime, Unlock Main Missions 16-18",
+      "location": "Magenta District",
+      "objective": "Handle Alpha Weedle problem",
+      "rewards": [
+        "₽1,500",
+        "Alpha Weedle",
+        "Sitrus Berry x5",
+        "Hondew Berry x5",
+        "Rindo Berry x5"
+      ]
+    },
+    {
+      "number": 44,
+      "name": "Vanillite's Fragrant Snow",
+      "unlock_requirement": "Main Mission 19 + Complete Side Mission 10",
+      "location": "Vert District",
+      "objective": "Collect fragrant snow from Vanillite",
+      "rewards": [
+        "₽2,500",
+        "Leaf Stone x1",
+        "Quiet Mint x3"
+      ]
+    },
+    {
+      "number": 45,
+      "name": "On Maintenance Duty",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Bleu District",
+      "objective": "Maintain Holovator system",
+      "rewards": [
+        "₽800",
+        "Holovator unlock",
+        "Serious Mint x1",
+        "Chilan Berry x10"
+      ]
+    },
+    {
+      "number": 46,
+      "name": "Pidgeot Soaring High",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Watch Pidgeot soar",
+      "rewards": [
+        "₽2,600",
+        "Repeat Ball x5",
+        "TM Fly x1"
+      ]
+    },
+    {
+      "number": 47,
+      "name": "Becoming a Furfrou Trimmer",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Learn Furfrou trimming basics",
+      "rewards": [
+        "₽800",
+        "Furfrou Trimming unlock",
+        "Revive x1",
+        "Exp. Candy S x3"
+      ]
+    },
+    {
+      "number": 48,
+      "name": "All Tied Up",
+      "unlock_requirement": "Defeat Josee in Main Mission 19",
+      "location": "Rouge District",
+      "objective": "Learn about binding moves",
+      "rewards": [
+        "₽1,500",
+        "Net Ball x10"
+      ]
+    },
+    {
+      "number": 49,
+      "name": "Hit and Heal",
+      "unlock_requirement": "Defeat Josee in Main Mission 19",
+      "location": "Rouge District",
+      "objective": "Learn HP-draining moves",
+      "rewards": [
+        "₽1,500",
+        "Big Root x1",
+        "Sitrus Berry x10"
+      ]
+    },
+    {
+      "number": 50,
+      "name": "Just a Few Questions for You...",
+      "unlock_requirement": "Night only, Defeat Josee in Main Mission 19",
+      "location": "Magenta District",
+      "objective": "Answer questions from NPC",
+      "rewards": [
+        "₽2,000",
+        "Lax Mint x3"
+      ]
+    },
+    {
+      "number": 51,
+      "name": "Floette Frolicking with Flowers",
+      "unlock_requirement": "Defeat Canari + Complete Side Mission 12",
+      "location": "Bleu District",
+      "objective": "Find Floette with different flowers",
+      "rewards": [
+        "₽2,500",
+        "New Hair Colors"
+      ]
+    },
+    {
+      "number": 52,
+      "name": "Numel Frozen Solid",
+      "unlock_requirement": "Defeat Canari in Main Mission 19",
+      "location": "Bleu District",
+      "objective": "Help frozen Numel",
+      "rewards": [
+        "₽900",
+        "Ice Heal x3"
+      ]
+    },
+    {
+      "number": 53,
+      "name": "The Most Electrifying Eelektrik",
+      "unlock_requirement": "Defeat Canari in Main Mission 19",
+      "location": "Bleu District",
+      "objective": "Find electrifying Eelektrik",
+      "rewards": [
+        "₽1,800",
+        "Thunder Stone x1",
+        "Calcium x1"
+      ]
+    },
+    {
+      "number": 54,
+      "name": "Get ENERGIZED!",
+      "unlock_requirement": "Defeat Gwynn in Main Mission 19",
+      "location": "Magenta District",
+      "objective": "Learn about energy-boosting items",
+      "rewards": [
+        "₽3,000",
+        "Scope Lens x1",
+        "Ultra Ball x3"
+      ]
+    },
+    {
+      "number": 55,
+      "name": "Carvanha, Menace of the Deep!",
+      "unlock_requirement": "Defeat Gwynn in Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Catch menacing Carvanha",
+      "rewards": [
+        "₽1,800",
+        "Dive Ball x3"
+      ]
+    },
+    {
+      "number": 56,
+      "name": "We'll Just Muscle Our Way Through",
+      "unlock_requirement": "Defeat Gwynn in Main Mission 19",
+      "location": "Jaune District",
+      "objective": "Unlock another Holovator",
+      "rewards": [
+        "₽900",
+        "Holovator unlock",
+        "Muscle Band x1"
+      ]
+    },
+    {
+      "number": 57,
+      "name": "The Camerupt Entrepreneur",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Help Camerupt businessman",
+      "rewards": [
+        "₽4,500",
+        "Sewer Entrance unlock",
+        "Fire Stone x1",
+        "Charcoal x1"
+      ]
+    },
+    {
+      "number": 58,
+      "name": "Better to Detect Than to Protect",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Learn about Detect move",
+      "rewards": [
+        "₽1,500",
+        "Black Belt x1",
+        "Exp. Candy M x3"
+      ]
+    },
+    {
+      "number": 59,
+      "name": "A Rematch with Hawlucha!",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Magenta District",
+      "objective": "Rematch against Hawlucha",
+      "rewards": [
+        "₽2,500",
+        "Focus Sash x1",
+        "Coba Berry x5"
+      ]
+    },
+    {
+      "number": 60,
+      "name": "Full Course of Battles: Two Stars",
+      "unlock_requirement": "Main Mission 20",
+      "location": "Rouge District",
+      "objective": "Complete 2-star restaurant challenge",
+      "rewards": [
+        "₽1,000",
+        "Restaurant Le Yeah battles",
+        "Calcium x3",
+        "Zinc x3",
+        "TM Whirlwind x1"
+      ]
+    },
+    {
+      "number": 61,
+      "name": "My Favorite Holovator",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Unlock favorite Holovator",
+      "rewards": [
+        "₽2,000",
+        "Holovator unlock",
+        "Poison Barb x1",
+        "Mega Shard x20"
+      ]
+    },
+    {
+      "number": 62,
+      "name": "Becoming a Pro Furfrou Trimmer",
+      "unlock_requirement": "Progress Main Mission 20 + Complete Side Mission 47",
+      "location": "Jaune District",
+      "objective": "Master pro Furfrou trimming",
+      "rewards": [
+        "₽1,600",
+        "New Furfrou trim styles",
+        "Revive x3",
+        "Exp. Candy M x3"
+      ]
+    },
+    {
+      "number": 63,
+      "name": "An Extra-Large Gogoat",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Magenta District",
+      "objective": "Find extra-large Gogoat",
+      "rewards": [
+        "₽8,000",
+        "Carbos x10"
+      ]
+    },
+    {
+      "number": 64,
+      "name": "Let It Rain, Let It Pour",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Rouge District",
+      "objective": "Experience rainy weather",
+      "rewards": [
+        "₽2,000",
+        "Mystic Water x1",
+        "Fresh Water x3"
+      ]
+    },
+    {
+      "number": 65,
+      "name": "Apartment Block Eeriness",
+      "unlock_requirement": "Progress Main Mission 20",
+      "location": "Rouge District",
+      "objective": "Investigate eerie apartment",
+      "rewards": [
+        "₽4,000",
+        "Magnet x1",
+        "Wacan Berry x5"
+      ]
+    },
+    {
+      "number": 66,
+      "name": "Investigating with Shuppet",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Bleu District",
+      "objective": "Investigate with Shuppet's help",
+      "rewards": [
+        "₽3,000"
+      ]
+    },
+    {
+      "number": 67,
+      "name": "Sylveon the Soother",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Vert District",
+      "objective": "Soothe with Sylveon",
+      "rewards": [
+        "₽2,700",
+        "Shell Bell x1",
+        "Hondew Berry x5"
+      ]
+    },
+    {
+      "number": 68,
+      "name": "The Best Use of Leftovers",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Vert District",
+      "objective": "Learn about Leftovers item",
+      "rewards": [
+        "₽1,500",
+        "Leftovers x1"
+      ]
+    },
+    {
+      "number": 69,
+      "name": "A Sky Battle, for Old Times' Sake",
+      "unlock_requirement": "Defeat Rogue Megas in Main Mission 20",
+      "location": "Magenta District",
+      "objective": "Participate in sky battle",
+      "rewards": [
+        "₽3,900",
+        "Sharp Beak x1",
+        "Power Anklet x1"
+      ]
+    },
+    {
+      "number": 70,
+      "name": "Who's the Strongest, Huh?!",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Bleu District",
+      "objective": "Prove who is strongest",
+      "rewards": [
+        "₽2,000",
+        "Black Glasses x1",
+        "Focus Band x1"
+      ]
+    },
+    {
+      "number": 71,
+      "name": "The Burning Gaze of Watchog",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Magenta District",
+      "objective": "Face Watchog's burning gaze",
+      "rewards": [
+        "₽1,200",
+        "Holovator unlock",
+        "Assault Vest x1",
+        "Full Heal x3"
+      ]
+    },
+    {
+      "number": 72,
+      "name": "Find My Galarian Stunfisk!",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Saison Canal",
+      "objective": "Find lost Galarian Stunfisk",
+      "rewards": [
+        "₽800",
+        "Galarian Stunfisk",
+        "Max Revive x1",
+        "Power Weight x1"
+      ]
+    },
+    {
+      "number": 73,
+      "name": "Full Course of Battles: High Rolling",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Rouge District",
+      "objective": "Complete high-stakes restaurant challenge",
+      "rewards": [
+        "₽1,500",
+        "Sushi High Roller battles",
+        "Qualot Berry x10",
+        "Grepa Berry x10",
+        "Kelpsy Berry x10"
+      ]
+    },
+    {
+      "number": 74,
+      "name": "Delibird Gets in a Flap",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Vert District",
+      "objective": "Help flapping Delibird",
+      "rewards": [
+        "₽500",
+        "Seed of Mastery x5"
+      ]
+    },
+    {
+      "number": 75,
+      "name": "Some Unusual Pokemon",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Vert District",
+      "objective": "Find unusual Pokemon",
+      "rewards": [
+        "₽3,200",
+        "Galarica Wreath x1",
+        "Galarica Cuff x1"
+      ]
+    },
+    {
+      "number": 76,
+      "name": "Let's Learn About Mega Evolution!",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Rouge District",
+      "objective": "Learn more about Mega Evolution",
+      "rewards": [
+        "₽500",
+        "Mega Shard x100"
+      ]
+    },
+    {
+      "number": 77,
+      "name": "Catch Mawile If You Can",
+      "unlock_requirement": "Main Mission 26",
+      "location": "Magenta District",
+      "objective": "Catch elusive Mawile",
+      "rewards": [
+        "₽1,900",
+        "Mawile",
+        "Ultra Ball x20"
+      ]
+    },
+    {
+      "number": 78,
+      "name": "Inkay's Fragrant Ink",
+      "unlock_requirement": "Progress Main Mission 26 + Complete Side Mission 44",
+      "location": "Vert District",
+      "objective": "Collect fragrant ink from Inkay",
+      "rewards": [
+        "₽2,000",
+        "Big Pearl x3"
+      ]
+    },
+    {
+      "number": 79,
+      "name": "A Fateful Swing of a Metronome",
+      "unlock_requirement": "Defeat Asami in Main Mission 26",
+      "location": "Jaune District",
+      "objective": "Experience Metronome chaos",
+      "rewards": [
+        "₽1,400",
+        "Metronome x1"
+      ]
+    },
+    {
+      "number": 80,
+      "name": "A Shocking Territorial Dispute",
+      "unlock_requirement": "Defeat Asami in Main Mission 26",
+      "location": "Jaune District",
+      "objective": "Resolve Electric-type dispute",
+      "rewards": [
+        "₽3,500",
+        "Holovator unlock",
+        "Quick Ball x4",
+        "Lumiose Galette x1"
+      ]
+    },
+    {
+      "number": 81,
+      "name": "Pancham the Courier",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Vert District",
+      "objective": "Help Pancham with deliveries",
+      "rewards": [
+        "₽1,200",
+        "Lumiose Galette x2"
+      ]
+    },
+    {
+      "number": 82,
+      "name": "Clauncher Launching Water Gun",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Jaune District",
+      "objective": "Watch Clauncher's water gun",
+      "rewards": [
+        "₽1,500",
+        "Pearl x3",
+        "Big Pearl x1"
+      ]
+    },
+    {
+      "number": 83,
+      "name": "Honedge's Cutting Edge",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Rouge District",
+      "objective": "Test Honedge's blade",
+      "rewards": [
+        "₽1,000",
+        "Dusk Stone x1",
+        "Hyper Potion x2"
+      ]
+    },
+    {
+      "number": 84,
+      "name": "Strike First to Make 'Em Flinch!",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Magenta District",
+      "objective": "Learn flinching strategies",
+      "rewards": [
+        "₽2,800",
+        "King's Rock x1"
+      ]
+    },
+    {
+      "number": 85,
+      "name": "Follow Litwick!",
+      "unlock_requirement": "After Rogue Megas appear in Main Mission 26",
+      "location": "Magenta District",
+      "objective": "Follow Litwick through area",
+      "rewards": [
+        "₽1,300",
+        "Life Orb x1"
+      ]
+    },
+    {
+      "number": 86,
+      "name": "Who Messed Up the Garden?",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Bleu District",
+      "objective": "Investigate garden vandalism",
+      "rewards": [
+        "₽2,000",
+        "Weakness Policy x1",
+        "Adamant Mint x3"
+      ]
+    },
+    {
+      "number": 87,
+      "name": "Becoming a Peerless Furfrou Trimmer",
+      "unlock_requirement": "Main Mission 30 + Complete Side Mission 62",
+      "location": "Jaune District",
+      "objective": "Achieve peerless trimming mastery",
+      "rewards": [
+        "₽2,400",
+        "New Furfrou trim styles",
+        "Max Revive x1",
+        "Exp. Candy L x2"
+      ]
+    },
+    {
+      "number": 88,
+      "name": "The Nervous Novice Cabbie",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Rouge District",
+      "objective": "Help nervous taxi driver",
+      "rewards": [
+        "₽4,500",
+        "Swift Feather x10",
+        "TM Agility x1"
+      ]
+    },
+    {
+      "number": 89,
+      "name": "Up, Up, and Away After Emolga!",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Jaune District",
+      "objective": "Chase flying Emolga",
+      "rewards": [
+        "₽2,000",
+        "Kelpsy Berry x8",
+        "Pomeg Berry x8",
+        "Tamato Berry x8"
+      ]
+    },
+    {
+      "number": 90,
+      "name": "Froslass's Unfinished Business",
+      "unlock_requirement": "Complete Side Mission 61 + Main Mission 30",
+      "location": "Bleu District",
+      "objective": "Help Froslass complete task",
+      "rewards": [
+        "₽400",
+        "Dawn Stone x1"
+      ]
+    },
+    {
+      "number": 91,
+      "name": "Dragon You Into Battle",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Vert District",
+      "objective": "Battle with Dragon-types",
+      "rewards": [
+        "₽5,000",
+        "Dragon Fang x1",
+        "Haban Berry x5"
+      ]
+    },
+    {
+      "number": 92,
+      "name": "The Beldum Blockade",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Bleu District",
+      "objective": "Clear Beldum blockade",
+      "rewards": [
+        "₽3,000",
+        "Holovator unlock",
+        "Rocky Helmet x1",
+        "Full Restore x1"
+      ]
+    },
+    {
+      "number": 93,
+      "name": "Finding a Place for Heliolisk",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Bleu District",
+      "objective": "Find home for Heliolisk",
+      "rewards": [
+        "₽4,000",
+        "Sun Stone x1"
+      ]
+    },
+    {
+      "number": 94,
+      "name": "Full Course of Battles: Three Stars",
+      "unlock_requirement": "Main Mission 31",
+      "location": "Rouge District",
+      "objective": "Complete 3-star restaurant challenge",
+      "rewards": [
+        "₽2,000",
+        "Restaurant Le Wow battles",
+        "HP Up x5",
+        "Carbos x5",
+        "TM Knock Off x1"
+      ]
+    },
+    {
+      "number": 95,
+      "name": "A Haunting Experience",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Jaune District",
+      "objective": "Experience ghost haunting",
+      "rewards": [
+        "₽4,444",
+        "Spell Tag x1"
+      ]
+    },
+    {
+      "number": 96,
+      "name": "Let Us Battle...Artistically",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Rouge District",
+      "objective": "Artistic Pokemon battle",
+      "rewards": [
+        "₽1,900",
+        "Bottle Cap x2",
+        "TM Self-Destruct x1"
+      ]
+    },
+    {
+      "number": 97,
+      "name": "Stop the Runaway Whirlipede!",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Magenta District",
+      "objective": "Stop runaway Whirlipede",
+      "rewards": [
+        "₽3,900",
+        "Repeat Ball x3",
+        "Quick Ball x3"
+      ]
+    },
+    {
+      "number": 98,
+      "name": "Jumbo Variety Pumpkaboo",
+      "unlock_requirement": "Main Mission 35",
+      "location": "Jaune District",
+      "objective": "Find different sized Pumpkaboo",
+      "rewards": [
+        "₽6,000",
+        "Seed of Mastery x5"
+      ]
+    },
+    {
+      "number": 99,
+      "name": "Pleasing Aron's Palate",
+      "unlock_requirement": "Talk to Emma in Main Mission 35",
+      "location": "Vert District",
+      "objective": "Feed Aron properly",
+      "rewards": [
+        "₽3,500",
+        "Zinc x5",
+        "Power Band x1"
+      ]
+    },
+    {
+      "number": 100,
+      "name": "Starmie on High",
+      "unlock_requirement": "Daytime, Talk to Emma in Main Mission 35",
+      "location": "Magenta District",
+      "objective": "Find Starmie on high ground",
+      "rewards": [
+        "₽2,800",
+        "Eviolite x1",
+        "Big Pearl x1"
+      ]
+    },
+    {
+      "number": 101,
+      "name": "Steadfast as Steel",
+      "unlock_requirement": "Talk to Emma in Main Mission 35",
+      "location": "Bleu District",
+      "objective": "Battle with Steel-types",
+      "rewards": [
+        "₽3,000",
+        "Metal Coat x1"
+      ]
+    },
+    {
+      "number": 102,
+      "name": "A Chilling Challenge",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Bleu District",
+      "objective": "Ice-type battle challenge",
+      "rewards": [
+        "₽4,200",
+        "Never-Melt Ice x1",
+        "Ice Stone x1"
+      ]
+    },
+    {
+      "number": 103,
+      "name": "Facing the Furfrou League",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Jaune District",
+      "objective": "Battle Furfrou trainers",
+      "rewards": [
+        "₽30,000",
+        "Gold Bottle Cap x1"
+      ]
+    },
+    {
+      "number": 104,
+      "name": "Abuzz About Bug Types",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Rouge District",
+      "objective": "Battle with Bug-types",
+      "rewards": [
+        "₽2,500",
+        "Scope Lens x1"
+      ]
+    },
+    {
+      "number": 105,
+      "name": "Trevenant, the Haunted Elder Tree!",
+      "unlock_requirement": "Talk to AZ in Main Mission 35 + Complete Side Mission 55",
+      "location": "Rouge District",
+      "objective": "Face the haunted Trevenant",
+      "rewards": [
+        "₽4,800",
+        "Dusk Ball x3",
+        "Soda Pop x1"
+      ]
+    },
+    {
+      "number": 106,
+      "name": "Klefki's Lost Key",
+      "unlock_requirement": "Talk to AZ in Main Mission 35",
+      "location": "Rouge District",
+      "objective": "Find Klefki's lost key",
+      "rewards": [
+        "₽5,000",
+        "Nugget x1"
+      ]
+    },
+    {
+      "number": 107,
+      "name": "The World's Greatest Pikachu!",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Rouge District",
+      "objective": "Battle the greatest Pikachu",
+      "rewards": [
+        "₽700",
+        "Exp. Candy L x3",
+        "Light Ball x1"
+      ]
+    },
+    {
+      "number": 108,
+      "name": "Alola, Raichu!",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Magenta District",
+      "objective": "Meet Alolan Raichu",
+      "rewards": [
+        "₽500",
+        "Alolan Raichu",
+        "Tamato Berry x10",
+        "Pomeg Berry x10"
+      ]
+    },
+    {
+      "number": 109,
+      "name": "Wondrous Self-Healing Pokemon",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Vert District",
+      "objective": "Study self-healing Pokemon",
+      "rewards": [
+        "₽4,500",
+        "Full Restore x5",
+        "Max Revive x2",
+        "Lucky Egg x1"
+      ]
+    },
+    {
+      "number": 110,
+      "name": "A Tune That Beckons Doom",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Rouge District",
+      "objective": "Hear the dooming tune",
+      "rewards": [
+        "₽3,400",
+        "Kasib Berry x5"
+      ]
+    },
+    {
+      "number": 111,
+      "name": "My Adorable, Adorable Babies",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Vert District",
+      "objective": "Help with baby Pokemon",
+      "rewards": [
+        "₽20,000",
+        "Moomoo Milk x12"
+      ]
+    },
+    {
+      "number": 112,
+      "name": "Exploring the Scents of Spritzee",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Magenta District",
+      "objective": "Explore Spritzee's scents",
+      "rewards": [
+        "₽4,000",
+        "Modest Mint x3",
+        "Exp. Candy L x1"
+      ]
+    },
+    {
+      "number": 113,
+      "name": "Bergmite sur un Avalugg",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Bleu District",
+      "objective": "Find Bergmite on Avalugg",
+      "rewards": [
+        "₽5,000",
+        "Exp. Candy L x4"
+      ]
+    },
+    {
+      "number": 114,
+      "name": "A Feather from Skarmory",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Vert District",
+      "objective": "Collect Skarmory feather",
+      "rewards": [
+        "₽3,500",
+        "Metal Coat x1",
+        "Babiri Berry x3"
+      ]
+    },
+    {
+      "number": 115,
+      "name": "Tyrantrum's Furious Jaws!",
+      "unlock_requirement": "Main Mission 38 + Complete Side Mission 105",
+      "location": "Rouge District",
+      "objective": "Witness Tyrantrum's power",
+      "rewards": [
+        "₽5,000",
+        "Protein x10"
+      ]
+    },
+    {
+      "number": 116,
+      "name": "Show the Power of Aurorus!",
+      "unlock_requirement": "Main Mission 38",
+      "location": "Bleu District",
+      "objective": "Battle with only Aurorus",
+      "rewards": [
+        "₽1,000",
+        "Rare Candy x3",
+        "Lemonade x1"
+      ]
+    },
+    {
+      "number": 117,
+      "name": "Josee's Training",
+      "unlock_requirement": "Main Mission 39",
+      "location": "Jaune District",
+      "objective": "Train with Josee",
+      "rewards": [
+        "₽1,500",
+        "Expert Belt x1",
+        "Seed of Mastery x10"
+      ]
+    },
+    {
+      "number": 118,
+      "name": "Goodbye, Gengar",
+      "unlock_requirement": "Main Mission 39 + Complete Side Mission 117",
+      "location": "Bleu District",
+      "objective": "Say goodbye to Gengar with Gwynn",
+      "rewards": [
+        "₽4,000",
+        "Exp. Candy L x2",
+        "Exp. Candy XL x1"
+      ]
+    },
+    {
+      "number": 119,
+      "name": "Le Super-Tournoi de Jacinthe O",
+      "unlock_requirement": "Complete 20 Reward Matches in Infinite Z-A Royale",
+      "location": "Rouge District",
+      "objective": "Ultimate tournament against Jacinthe",
+      "rewards": [
+        "₽300,000",
+        "Luxury Ball x30"
+      ]
+    }
+  ],
+  "mega_evolutions": [
+    {
+      "name": "Mega Charizard X",
+      "base_pokemon": "Charizard",
+      "type": [
+        "Fire",
+        "Dragon"
+      ],
+      "mega_stone": "Charizardite X",
+      "base_stats": {
+        "hp": 78,
+        "attack": 130,
+        "defense": 111,
+        "sp_attack": 130,
+        "sp_defense": 85,
+        "speed": 100
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Charizard Y",
+      "base_pokemon": "Charizard",
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "mega_stone": "Charizardite Y",
+      "base_stats": {
+        "hp": 78,
+        "attack": 104,
+        "defense": 78,
+        "sp_attack": 159,
+        "sp_defense": 115,
+        "speed": 100
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Blastoise",
+      "base_pokemon": "Blastoise",
+      "type": [
+        "Water"
+      ],
+      "mega_stone": "Blastoisinite",
+      "base_stats": {
+        "hp": 79,
+        "attack": 103,
+        "defense": 120,
+        "sp_attack": 135,
+        "sp_defense": 115,
+        "speed": 78
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Venusaur",
+      "base_pokemon": "Venusaur",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "mega_stone": "Venusaurite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 123,
+        "sp_attack": 122,
+        "sp_defense": 120,
+        "speed": 80
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Pidgeot",
+      "base_pokemon": "Pidgeot",
+      "type": [
+        "Normal",
+        "Flying"
+      ],
+      "mega_stone": "Pidgeotite",
+      "base_stats": {
+        "hp": 83,
+        "attack": 80,
+        "defense": 80,
+        "sp_attack": 135,
+        "sp_defense": 80,
+        "speed": 121
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Victreebel",
+      "base_pokemon": "Victreebel",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "mega_stone": "Victreebelite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 125,
+        "defense": 85,
+        "sp_attack": 135,
+        "sp_defense": 95,
+        "speed": 70
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Slowbro",
+      "base_pokemon": "Slowbro",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "mega_stone": "Slowbronite",
+      "base_stats": {
+        "hp": 95,
+        "attack": 75,
+        "defense": 180,
+        "sp_attack": 130,
+        "sp_defense": 80,
+        "speed": 30
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Gengar",
+      "base_pokemon": "Gengar",
+      "type": [
+        "Ghost",
+        "Poison"
+      ],
+      "mega_stone": "Gengarite",
+      "base_stats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 80,
+        "sp_attack": 170,
+        "sp_defense": 95,
+        "speed": 130
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Kangaskhan",
+      "base_pokemon": "Kangaskhan",
+      "type": [
+        "Normal"
+      ],
+      "mega_stone": "Kangaskhanite",
+      "base_stats": {
+        "hp": 105,
+        "attack": 125,
+        "defense": 100,
+        "sp_attack": 60,
+        "sp_defense": 100,
+        "speed": 100
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Starmie",
+      "base_pokemon": "Starmie",
+      "type": [
+        "Water",
+        "Psychic"
+      ],
+      "mega_stone": "Starmite",
+      "base_stats": {
+        "hp": 60,
+        "attack": 140,
+        "defense": 105,
+        "sp_attack": 130,
+        "sp_defense": 105,
+        "speed": 120
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Pinsir",
+      "base_pokemon": "Pinsir",
+      "type": [
+        "Bug",
+        "Flying"
+      ],
+      "mega_stone": "Pinsirite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 155,
+        "defense": 120,
+        "sp_attack": 65,
+        "sp_defense": 90,
+        "speed": 105
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Gyarados",
+      "base_pokemon": "Gyarados",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "mega_stone": "Gyaradosite",
+      "base_stats": {
+        "hp": 95,
+        "attack": 155,
+        "defense": 109,
+        "sp_attack": 70,
+        "sp_defense": 130,
+        "speed": 81
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Aerodactyl",
+      "base_pokemon": "Aerodactyl",
+      "type": [
+        "Rock",
+        "Flying"
+      ],
+      "mega_stone": "Aerodactylite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 135,
+        "defense": 85,
+        "sp_attack": 70,
+        "sp_defense": 95,
+        "speed": 150
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Dragonite",
+      "base_pokemon": "Dragonite",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "mega_stone": "Dragonitite",
+      "base_stats": {
+        "hp": 91,
+        "attack": 124,
+        "defense": 115,
+        "sp_attack": 145,
+        "sp_defense": 125,
+        "speed": 100
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Meganium",
+      "base_pokemon": "Meganium",
+      "type": [
+        "Grass",
+        "Fairy"
+      ],
+      "mega_stone": "Meganiumite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 92,
+        "defense": 115,
+        "sp_attack": 143,
+        "sp_defense": 115,
+        "speed": 80
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Feraligatr",
+      "base_pokemon": "Feraligatr",
+      "type": [
+        "Water"
+      ],
+      "mega_stone": "Feraligatrite",
+      "base_stats": {
+        "hp": 85,
+        "attack": 160,
+        "defense": 125,
+        "sp_attack": 89,
+        "sp_defense": 93,
+        "speed": 78
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Ampharos",
+      "base_pokemon": "Ampharos",
+      "type": [
+        "Electric",
+        "Dragon"
+      ],
+      "mega_stone": "Ampharosite",
+      "base_stats": {
+        "hp": 90,
+        "attack": 95,
+        "defense": 105,
+        "sp_attack": 165,
+        "sp_defense": 110,
+        "speed": 45
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Steelix",
+      "base_pokemon": "Steelix",
+      "type": [
+        "Steel",
+        "Ground"
+      ],
+      "mega_stone": "Steelixite",
+      "base_stats": {
+        "hp": 75,
+        "attack": 125,
+        "defense": 230,
+        "sp_attack": 55,
+        "sp_defense": 95,
+        "speed": 30
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Scizor",
+      "base_pokemon": "Scizor",
+      "type": [
+        "Bug",
+        "Steel"
+      ],
+      "mega_stone": "Scizorite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 150,
+        "defense": 140,
+        "sp_attack": 65,
+        "sp_defense": 100,
+        "speed": 75
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Heracross",
+      "base_pokemon": "Heracross",
+      "type": [
+        "Bug",
+        "Fighting"
+      ],
+      "mega_stone": "Heracronite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 185,
+        "defense": 115,
+        "sp_attack": 40,
+        "sp_defense": 105,
+        "speed": 75
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Houndoom",
+      "base_pokemon": "Houndoom",
+      "type": [
+        "Dark",
+        "Fire"
+      ],
+      "mega_stone": "Houndoominite",
+      "base_stats": {
+        "hp": 75,
+        "attack": 90,
+        "defense": 90,
+        "sp_attack": 140,
+        "sp_defense": 90,
+        "speed": 115
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Tyranitar",
+      "base_pokemon": "Tyranitar",
+      "type": [
+        "Rock",
+        "Dark"
+      ],
+      "mega_stone": "Tyranitarite",
+      "base_stats": {
+        "hp": 100,
+        "attack": 164,
+        "defense": 150,
+        "sp_attack": 95,
+        "sp_defense": 120,
+        "speed": 71
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Gardevoir",
+      "base_pokemon": "Gardevoir",
+      "type": [
+        "Psychic",
+        "Fairy"
+      ],
+      "mega_stone": "Gardevoirite",
+      "base_stats": {
+        "hp": 68,
+        "attack": 85,
+        "defense": 65,
+        "sp_attack": 165,
+        "sp_defense": 135,
+        "speed": 100
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Gallade",
+      "base_pokemon": "Gallade",
+      "type": [
+        "Psychic",
+        "Fighting"
+      ],
+      "mega_stone": "Galladite",
+      "base_stats": {
+        "hp": 68,
+        "attack": 165,
+        "defense": 95,
+        "sp_attack": 65,
+        "sp_defense": 115,
+        "speed": 110
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Sableye",
+      "base_pokemon": "Sableye",
+      "type": [
+        "Dark",
+        "Ghost"
+      ],
+      "mega_stone": "Sablenite",
+      "base_stats": {
+        "hp": 50,
+        "attack": 85,
+        "defense": 125,
+        "sp_attack": 85,
+        "sp_defense": 115,
+        "speed": 20
+      },
+      "tier": "C"
+    },
+    {
+      "name": "Mega Mawile",
+      "base_pokemon": "Mawile",
+      "type": [
+        "Steel",
+        "Fairy"
+      ],
+      "mega_stone": "Mawilite",
+      "base_stats": {
+        "hp": 50,
+        "attack": 105,
+        "defense": 125,
+        "sp_attack": 55,
+        "sp_defense": 95,
+        "speed": 50
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Aggron",
+      "base_pokemon": "Aggron",
+      "type": [
+        "Steel"
+      ],
+      "mega_stone": "Aggronite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 140,
+        "defense": 230,
+        "sp_attack": 60,
+        "sp_defense": 80,
+        "speed": 50
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Medicham",
+      "base_pokemon": "Medicham",
+      "type": [
+        "Fighting",
+        "Psychic"
+      ],
+      "mega_stone": "Medichamite",
+      "base_stats": {
+        "hp": 60,
+        "attack": 100,
+        "defense": 85,
+        "sp_attack": 80,
+        "sp_defense": 85,
+        "speed": 100
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Manectric",
+      "base_pokemon": "Manectric",
+      "type": [
+        "Electric"
+      ],
+      "mega_stone": "Manectite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 75,
+        "defense": 80,
+        "sp_attack": 135,
+        "sp_defense": 80,
+        "speed": 135
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Camerupt",
+      "base_pokemon": "Camerupt",
+      "type": [
+        "Fire",
+        "Ground"
+      ],
+      "mega_stone": "Cameruptite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 120,
+        "defense": 100,
+        "sp_attack": 145,
+        "sp_defense": 105,
+        "speed": 20
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Altaria",
+      "base_pokemon": "Altaria",
+      "type": [
+        "Dragon",
+        "Fairy"
+      ],
+      "mega_stone": "Altarianite",
+      "base_stats": {
+        "hp": 75,
+        "attack": 110,
+        "defense": 110,
+        "sp_attack": 110,
+        "sp_defense": 105,
+        "speed": 80
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Banette",
+      "base_pokemon": "Banette",
+      "type": [
+        "Ghost"
+      ],
+      "mega_stone": "Banettite",
+      "base_stats": {
+        "hp": 64,
+        "attack": 165,
+        "defense": 75,
+        "sp_attack": 93,
+        "sp_defense": 83,
+        "speed": 75
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Absol",
+      "base_pokemon": "Absol",
+      "type": [
+        "Dark"
+      ],
+      "mega_stone": "Absolite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 150,
+        "defense": 60,
+        "sp_attack": 115,
+        "sp_defense": 60,
+        "speed": 115
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Glalie",
+      "base_pokemon": "Glalie",
+      "type": [
+        "Ice"
+      ],
+      "mega_stone": "Glalitite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 80,
+        "sp_attack": 120,
+        "sp_defense": 80,
+        "speed": 100
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Salamence",
+      "base_pokemon": "Salamence",
+      "type": [
+        "Dragon",
+        "Flying"
+      ],
+      "mega_stone": "Salamencite",
+      "base_stats": {
+        "hp": 95,
+        "attack": 145,
+        "defense": 130,
+        "sp_attack": 120,
+        "sp_defense": 90,
+        "speed": 120
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Metagross",
+      "base_pokemon": "Metagross",
+      "type": [
+        "Steel",
+        "Psychic"
+      ],
+      "mega_stone": "Metagrossite",
+      "base_stats": {
+        "hp": 80,
+        "attack": 145,
+        "defense": 150,
+        "sp_attack": 105,
+        "sp_defense": 110,
+        "speed": 110
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Roserade",
+      "base_pokemon": "Roserade",
+      "type": [
+        "Grass",
+        "Poison"
+      ],
+      "mega_stone": "Roserade",
+      "base_stats": {
+        "hp": 60,
+        "attack": 70,
+        "defense": 75,
+        "sp_attack": 145,
+        "sp_defense": 115,
+        "speed": 110
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Lopunny",
+      "base_pokemon": "Lopunny",
+      "type": [
+        "Normal",
+        "Fighting"
+      ],
+      "mega_stone": "Lopunnite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 136,
+        "defense": 94,
+        "sp_attack": 54,
+        "sp_defense": 96,
+        "speed": 135
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Garchomp",
+      "base_pokemon": "Garchomp",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "mega_stone": "Garchompite",
+      "base_stats": {
+        "hp": 108,
+        "attack": 170,
+        "defense": 115,
+        "sp_attack": 120,
+        "sp_defense": 95,
+        "speed": 92
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Lucario",
+      "base_pokemon": "Lucario",
+      "type": [
+        "Fighting",
+        "Steel"
+      ],
+      "mega_stone": "Lucarionite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 145,
+        "defense": 88,
+        "sp_attack": 140,
+        "sp_defense": 70,
+        "speed": 112
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Hippowdon",
+      "base_pokemon": "Hippowdon",
+      "type": [
+        "Ground"
+      ],
+      "mega_stone": "Hippowdonite",
+      "base_stats": {
+        "hp": 108,
+        "attack": 132,
+        "defense": 118,
+        "sp_attack": 68,
+        "sp_defense": 72,
+        "speed": 47
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Abomasnow",
+      "base_pokemon": "Abomasnow",
+      "type": [
+        "Grass",
+        "Ice"
+      ],
+      "mega_stone": "Abomasite",
+      "base_stats": {
+        "hp": 90,
+        "attack": 132,
+        "defense": 105,
+        "sp_attack": 132,
+        "sp_defense": 105,
+        "speed": 30
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Froslass",
+      "base_pokemon": "Froslass",
+      "type": [
+        "Ice",
+        "Ghost"
+      ],
+      "mega_stone": "Froslassite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 80,
+        "defense": 70,
+        "sp_attack": 140,
+        "sp_defense": 100,
+        "speed": 120
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Emboar",
+      "base_pokemon": "Emboar",
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "mega_stone": "Emboarite",
+      "base_stats": {
+        "hp": 110,
+        "attack": 148,
+        "defense": 75,
+        "sp_attack": 110,
+        "sp_defense": 110,
+        "speed": 75
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Audino",
+      "base_pokemon": "Audino",
+      "type": [
+        "Normal",
+        "Fairy"
+      ],
+      "mega_stone": "Audinite",
+      "base_stats": {
+        "hp": 103,
+        "attack": 60,
+        "defense": 126,
+        "sp_attack": 80,
+        "sp_defense": 126,
+        "speed": 50
+      },
+      "tier": "C"
+    },
+    {
+      "name": "Mega Excadrill",
+      "base_pokemon": "Excadrill",
+      "type": [
+        "Ground",
+        "Steel"
+      ],
+      "mega_stone": "Excadrillite",
+      "base_stats": {
+        "hp": 110,
+        "attack": 165,
+        "defense": 100,
+        "sp_attack": 65,
+        "sp_defense": 65,
+        "speed": 103
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Scolipede",
+      "base_pokemon": "Scolipede",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "mega_stone": "Scolipedite",
+      "base_stats": {
+        "hp": 60,
+        "attack": 140,
+        "defense": 149,
+        "sp_attack": 75,
+        "sp_defense": 99,
+        "speed": 62
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Scrafty",
+      "base_pokemon": "Scrafty",
+      "type": [
+        "Dark",
+        "Fighting"
+      ],
+      "mega_stone": "Scraftite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 130,
+        "defense": 135,
+        "sp_attack": 55,
+        "sp_defense": 135,
+        "speed": 68
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Eelektross",
+      "base_pokemon": "Eelektross",
+      "type": [
+        "Electric"
+      ],
+      "mega_stone": "Eelektrossite",
+      "base_stats": {
+        "hp": 85,
+        "attack": 145,
+        "defense": 80,
+        "sp_attack": 135,
+        "sp_defense": 90,
+        "speed": 80
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Chandelure",
+      "base_pokemon": "Chandelure",
+      "type": [
+        "Ghost",
+        "Fire"
+      ],
+      "mega_stone": "Chandelite",
+      "base_stats": {
+        "hp": 60,
+        "attack": 75,
+        "defense": 110,
+        "sp_attack": 175,
+        "sp_defense": 110,
+        "speed": 90
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Chesnaught",
+      "base_pokemon": "Chesnaught",
+      "type": [
+        "Grass",
+        "Fighting"
+      ],
+      "mega_stone": "Chesnaughtite",
+      "base_stats": {
+        "hp": 88,
+        "attack": 137,
+        "defense": 172,
+        "sp_attack": 74,
+        "sp_defense": 115,
+        "speed": 44
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Delphox",
+      "base_pokemon": "Delphox",
+      "type": [
+        "Fire",
+        "Psychic"
+      ],
+      "mega_stone": "Delphoxite",
+      "base_stats": {
+        "hp": 75,
+        "attack": 69,
+        "defense": 72,
+        "sp_attack": 159,
+        "sp_defense": 125,
+        "speed": 134
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Greninja",
+      "base_pokemon": "Greninja",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "mega_stone": "Greninjite",
+      "base_stats": {
+        "hp": 72,
+        "attack": 125,
+        "defense": 77,
+        "sp_attack": 133,
+        "sp_defense": 81,
+        "speed": 142
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Pyroar",
+      "base_pokemon": "Pyroar",
+      "type": [
+        "Fire",
+        "Normal"
+      ],
+      "mega_stone": "Pyroarite",
+      "base_stats": {
+        "hp": 86,
+        "attack": 88,
+        "defense": 92,
+        "sp_attack": 129,
+        "sp_defense": 86,
+        "speed": 126
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Floette",
+      "base_pokemon": "Floette",
+      "type": [
+        "Fairy"
+      ],
+      "mega_stone": "Floettite",
+      "base_stats": {
+        "hp": 74,
+        "attack": 85,
+        "defense": 87,
+        "sp_attack": 155,
+        "sp_defense": 148,
+        "speed": 102
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Malamar",
+      "base_pokemon": "Malamar",
+      "type": [
+        "Dark",
+        "Psychic"
+      ],
+      "mega_stone": "Malamarite",
+      "base_stats": {
+        "hp": 86,
+        "attack": 102,
+        "defense": 88,
+        "sp_attack": 98,
+        "sp_defense": 120,
+        "speed": 88
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Barbaracle",
+      "base_pokemon": "Barbaracle",
+      "type": [
+        "Rock",
+        "Water"
+      ],
+      "mega_stone": "Barbaraclite",
+      "base_stats": {
+        "hp": 72,
+        "attack": 140,
+        "defense": 130,
+        "sp_attack": 64,
+        "sp_defense": 106,
+        "speed": 88
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Dragalge",
+      "base_pokemon": "Dragalge",
+      "type": [
+        "Poison",
+        "Dragon"
+      ],
+      "mega_stone": "Dragalgite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 85,
+        "defense": 105,
+        "sp_attack": 132,
+        "sp_defense": 163,
+        "speed": 44
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Clefable",
+      "base_pokemon": "Clefable",
+      "type": [
+        "Fairy"
+      ],
+      "mega_stone": "Clefablite",
+      "base_stats": {
+        "hp": 95,
+        "attack": 80,
+        "defense": 93,
+        "sp_attack": 135,
+        "sp_defense": 110,
+        "speed": 70
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Hawlucha",
+      "base_pokemon": "Hawlucha",
+      "type": [
+        "Fighting",
+        "Flying"
+      ],
+      "mega_stone": "Hawluchanite",
+      "base_stats": {
+        "hp": 78,
+        "attack": 137,
+        "defense": 100,
+        "sp_attack": 74,
+        "sp_defense": 93,
+        "speed": 118
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Skarmory",
+      "base_pokemon": "Skarmory",
+      "type": [
+        "Steel",
+        "Flying"
+      ],
+      "mega_stone": "Skarmorite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 140,
+        "defense": 110,
+        "sp_attack": 40,
+        "sp_defense": 100,
+        "speed": 110
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Drampa",
+      "base_pokemon": "Drampa",
+      "type": [
+        "Normal",
+        "Dragon"
+      ],
+      "mega_stone": "Drampite",
+      "base_stats": {
+        "hp": 78,
+        "attack": 85,
+        "defense": 110,
+        "sp_attack": 160,
+        "sp_defense": 116,
+        "speed": 36
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Falinks",
+      "base_pokemon": "Falinks",
+      "type": [
+        "Fighting"
+      ],
+      "mega_stone": "Falinksite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 135,
+        "defense": 135,
+        "sp_attack": 70,
+        "sp_defense": 65,
+        "speed": 100
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Zygarde",
+      "base_pokemon": "Zygarde",
+      "type": [
+        "Dragon",
+        "Ground"
+      ],
+      "mega_stone": "Zygardenite",
+      "base_stats": {
+        "hp": 216,
+        "attack": 70,
+        "defense": 91,
+        "sp_attack": 216,
+        "sp_defense": 85,
+        "speed": 100
+      },
+      "tier": "S"
+    },
+    {
+      "name": "Mega Beedrill",
+      "base_pokemon": "Beedrill",
+      "type": [
+        "Bug",
+        "Poison"
+      ],
+      "mega_stone": "Beedrillite",
+      "base_stats": {
+        "hp": 65,
+        "attack": 150,
+        "defense": 40,
+        "sp_attack": 15,
+        "sp_defense": 80,
+        "speed": 145
+      },
+      "tier": "B"
+    },
+    {
+      "name": "Mega Alakazam",
+      "base_pokemon": "Alakazam",
+      "type": [
+        "Psychic"
+      ],
+      "mega_stone": "Alakazite",
+      "base_stats": {
+        "hp": 55,
+        "attack": 50,
+        "defense": 65,
+        "sp_attack": 175,
+        "sp_defense": 105,
+        "speed": 150
+      },
+      "tier": "A"
+    },
+    {
+      "name": "Mega Sharpedo",
+      "base_pokemon": "Sharpedo",
+      "type": [
+        "Water",
+        "Dark"
+      ],
+      "mega_stone": "Sharpedonite",
+      "base_stats": {
+        "hp": 70,
+        "attack": 140,
+        "defense": 70,
+        "sp_attack": 110,
+        "sp_defense": 65,
+        "speed": 105
+      },
+      "tier": "B"
+    }
+  ],
+  "wild_zones": [
+    {
+      "number": 1,
+      "name": "Wild Zone 1 - Vert District",
+      "unlock_requirement": "Main Mission 3",
+      "location": "Near Hotel Z, southern part of map",
+      "pokemon": [
+        "Weedle",
+        "Pidgey",
+        "Pichu",
+        "Mareep",
+        "Bunnelby",
+        "Fletchling",
+        "Scatterbug"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Pidgey",
+          "level": 24,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "5-10"
+    },
+    {
+      "number": 2,
+      "name": "Wild Zone 2",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Southeast of center",
+      "pokemon": [
+        "Kakuna",
+        "Staryu",
+        "Magikarp",
+        "Budew",
+        "Patrat",
+        "Binacle"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Patrat",
+          "level": 19,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Magikarp",
+          "level": 32,
+          "spawn_time": "Day"
+        },
+        {
+          "name": "Staryu",
+          "level": 32,
+          "spawn_time": "Night"
+        }
+      ],
+      "pokemon_levels": "8-15"
+    },
+    {
+      "number": 3,
+      "name": "Wild Zone 3 - Rouge District",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District northwest",
+      "pokemon": [
+        "Skiddo",
+        "Pancham",
+        "Litleo",
+        "Scatterbug",
+        "Fletchling"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Litleo",
+          "level": 24,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "10-16"
+    },
+    {
+      "number": 4,
+      "name": "Wild Zone 4 - Cemetery",
+      "unlock_requirement": "Main Mission 5",
+      "location": "Rouge District",
+      "pokemon": [
+        "Spinarak",
+        "Gastly",
+        "Shuppet",
+        "Honedge"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Spinarak",
+          "level": 21,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "10-16"
+    },
+    {
+      "number": 5,
+      "name": "Wild Zone 5",
+      "unlock_requirement": "Main Mission 6",
+      "location": "Vert District",
+      "pokemon": [
+        "Bellsprout",
+        "Venipede",
+        "Whirlipede",
+        "Roselia"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Bellsprout",
+          "level": 25,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Whirlipede",
+          "level": 28,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "15-22"
+    },
+    {
+      "number": 6,
+      "name": "Wild Zone 6 - Saison Canal",
+      "unlock_requirement": "Main Mission 6",
+      "location": "Jaune District",
+      "pokemon": [
+        "Binacle",
+        "Clauncher",
+        "Staryu",
+        "Magikarp",
+        "Houndour",
+        "Pikachu"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Houndoom",
+          "level": 33,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Binacle",
+          "level": 33,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Pikachu",
+          "level": 40,
+          "spawn_time": "Night"
+        }
+      ],
+      "pokemon_levels": "18-28"
+    },
+    {
+      "number": 7,
+      "name": "Wild Zone 7",
+      "unlock_requirement": "Main Mission 6",
+      "location": "Vert District",
+      "pokemon": [
+        "Fletchling",
+        "Fletchinder",
+        "Pidgeotto",
+        "Swablu"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Fletchinder",
+          "level": 33,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "20-28"
+    },
+    {
+      "number": 8,
+      "name": "Wild Zone 8",
+      "unlock_requirement": "Main Mission 8",
+      "location": "Jaune District",
+      "pokemon": [
+        "Sandile",
+        "Krokorok",
+        "Hippopotas",
+        "Numel"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Krokorok",
+          "level": 38,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "22-32"
+    },
+    {
+      "number": 9,
+      "name": "Wild Zone 9",
+      "unlock_requirement": "Main Mission 10",
+      "location": "Magenta District",
+      "pokemon": [
+        "Electrike",
+        "Manectric",
+        "Espurr",
+        "Meowstic",
+        "Helioptile"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Manectric",
+          "level": 40,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Meowstic-M",
+          "level": 41,
+          "spawn_time": "Day"
+        },
+        {
+          "name": "Meowstic-F",
+          "level": 41,
+          "spawn_time": "Night"
+        }
+      ],
+      "pokemon_levels": "28-38"
+    },
+    {
+      "number": 10,
+      "name": "Wild Zone 10 - Bleu Sector 10",
+      "unlock_requirement": "Main Mission 10",
+      "location": "Bleu District, south of Wild Zone 9",
+      "pokemon": [
+        "Patrat",
+        "Watchog",
+        "Sharpedo",
+        "Carvanha",
+        "Arbok",
+        "Ekans"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Watchog",
+          "level": 41,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Sharpedo",
+          "level": 43,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Arbok",
+          "level": 50,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "30-42"
+    },
+    {
+      "number": 11,
+      "name": "Wild Zone 11 - Jaune Sector 10",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Jaune District, covers Saison Canal east",
+      "pokemon": [
+        "Slowpoke",
+        "Slowbro",
+        "Clauncher",
+        "Clawitzer",
+        "Psyduck",
+        "Golduck"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Clawitzer",
+          "level": 42,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Slowbro",
+          "level": 43,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "32-44"
+    },
+    {
+      "number": 12,
+      "name": "Wild Zone 12 - Aymlis Park",
+      "unlock_requirement": "Main Mission 14",
+      "location": "Bleu District, west of Stone Emporium",
+      "pokemon": [
+        "Snover",
+        "Abomasnow",
+        "Bergmite",
+        "Avalugg",
+        "Snorunt",
+        "Glalie",
+        "Vanillite",
+        "Vanilluxe"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Abomasnow",
+          "level": 43,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Avalugg",
+          "level": 54,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "34-46"
+    },
+    {
+      "number": 13,
+      "name": "Wild Zone 13",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Magenta District",
+      "pokemon": [
+        "Weepinbell",
+        "Victreebel",
+        "Phantump",
+        "Trevenant",
+        "Pumpkaboo",
+        "Gourgeist"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Weepinbell",
+          "level": 46,
+          "spawn_time": "Day"
+        },
+        {
+          "name": "Trevenant",
+          "level": 48,
+          "spawn_time": "Night"
+        }
+      ],
+      "pokemon_levels": "36-50"
+    },
+    {
+      "number": 14,
+      "name": "Wild Zone 14",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Vert District",
+      "pokemon": [
+        "Drilbur",
+        "Excadrill",
+        "Onix",
+        "Steelix",
+        "Machop",
+        "Machoke"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Excadrill",
+          "level": 49,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "38-50"
+    },
+    {
+      "number": 15,
+      "name": "Wild Zone 15",
+      "unlock_requirement": "Main Mission 19",
+      "location": "Jaune District",
+      "pokemon": [
+        "Weedle",
+        "Kakuna",
+        "Beedrill",
+        "Gastly",
+        "Haunter",
+        "Banette",
+        "Gourgeist"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Beedrill",
+          "level": 52,
+          "spawn_time": "Day"
+        },
+        {
+          "name": "Banette",
+          "level": 52,
+          "spawn_time": "Night"
+        },
+        {
+          "name": "Gourgeist (Average)",
+          "level": 52,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "40-54"
+    },
+    {
+      "number": 16,
+      "name": "Wild Zone 16",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Rouge District",
+      "pokemon": [
+        "Mareep",
+        "Flaaffy",
+        "Ampharos",
+        "Heliolisk",
+        "Dedenne"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Ampharos",
+          "level": 52,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "42-56"
+    },
+    {
+      "number": 17,
+      "name": "Wild Zone 17",
+      "unlock_requirement": "Main Mission 24",
+      "location": "Magenta District",
+      "pokemon": [
+        "Mawile",
+        "Litleo",
+        "Pyroar",
+        "Furfrou",
+        "Skarmory"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Mawile",
+          "level": 56,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Pyroar",
+          "level": 56,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "44-58"
+    },
+    {
+      "number": 18,
+      "name": "Wild Zone 18",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Vert District",
+      "pokemon": [
+        "Buneary",
+        "Lopunny",
+        "Bagon",
+        "Shelgon",
+        "Salamence",
+        "Noibat",
+        "Noivern"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Lopunny",
+          "level": 56,
+          "spawn_time": "Day/Night"
+        },
+        {
+          "name": "Salamence",
+          "level": 62,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "46-62"
+    },
+    {
+      "number": 19,
+      "name": "Wild Zone 19",
+      "unlock_requirement": "Main Mission 30",
+      "location": "Bleu District",
+      "pokemon": [
+        "Clefairy",
+        "Clefable",
+        "Furfrou",
+        "Carbink"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "Furfrou",
+          "level": 58,
+          "spawn_time": "Day"
+        },
+        {
+          "name": "Clefairy",
+          "level": 59,
+          "spawn_time": "Night"
+        }
+      ],
+      "pokemon_levels": "48-62"
+    },
+    {
+      "number": 20,
+      "name": "Wild Zone 20 - Post-Game Paradise",
+      "unlock_requirement": "Main Mission 37 + Main Mission 38",
+      "location": "Dead center of Lumiose City, beneath tower ruins",
+      "pokemon": [
+        "Charmander",
+        "Squirtle",
+        "Bulbasaur",
+        "Chikorita",
+        "Totodile",
+        "Tepig",
+        "Malamar",
+        "Lucario",
+        "Dragalge",
+        "Roserade",
+        "Hippowdon",
+        "Gardevoir",
+        "Aggron",
+        "Scrafty",
+        "Garbodor"
+      ],
+      "alpha_pokemon": [
+        {
+          "name": "All fully evolved Pokemon from main Pokedex",
+          "level": 64,
+          "spawn_time": "Day/Night"
+        }
+      ],
+      "pokemon_levels": "53-64",
+      "special_notes": "Contains starter Pokemon and has highest chance for Alpha spawns of any fully-evolved Pokemon"
+    }
+  ],
+  "locations": {
+    "districts": [
+      {
+        "name": "Vert District (Green)",
+        "description": "Verdant district with parks and green spaces",
+        "notable_locations": [
+          "Hotel Z",
+          "Pokemon Research Lab",
+          "Wild Zone 1",
+          "Wild Zone 5",
+          "Wild Zone 7",
+          "Wild Zone 14",
+          "Wild Zone 18"
+        ],
+        "shops": [
+          "Stone Emporium"
+        ],
+        "facilities": [
+          "Pokemon Center",
+          "Boutique"
+        ]
+      },
+      {
+        "name": "Rouge District (Red)",
+        "description": "Historical district with cultural landmarks",
+        "notable_locations": [
+          "Looker Bureau",
+          "Museum",
+          "Wild Zone 3",
+          "Wild Zone 4",
+          "Restaurant Le Nah",
+          "Restaurant Le Yeah",
+          "Restaurant Le Wow"
+        ],
+        "shops": [],
+        "facilities": [
+          "Pokemon Center",
+          "School"
+        ]
+      },
+      {
+        "name": "Bleu District (Blue)",
+        "description": "Waterfront district along canals",
+        "notable_locations": [
+          "Aymlis Park (Wild Zone 12)",
+          "Wild Zone 10",
+          "Wild Zone 19",
+          "Cafe Classe"
+        ],
+        "shops": [],
+        "facilities": [
+          "Pokemon Center",
+          "Boutique",
+          "Hair Salon"
+        ]
+      },
+      {
+        "name": "Jaune District (Yellow)",
+        "description": "Commercial district with businesses",
+        "notable_locations": [
+          "Wild Zone 6 (Saison Canal)",
+          "Wild Zone 8",
+          "Wild Zone 11",
+          "Wild Zone 15",
+          "Fist of Justice Dojo"
+        ],
+        "shops": [
+          "Racine Construction"
+        ],
+        "facilities": [
+          "Pokemon Center"
+        ]
+      },
+      {
+        "name": "Magenta District",
+        "description": "Entertainment and technology district",
+        "notable_locations": [
+          "Quasartico Inc.",
+          "Wild Zone 9",
+          "Wild Zone 13",
+          "Wild Zone 17",
+          "Shutterbug Cafe",
+          "Cafe Gallant"
+        ],
+        "shops": [
+          "Quasartico Inc. Mega Stone Shop"
+        ],
+        "facilities": [
+          "Pokemon Center",
+          "Electrical Substation"
+        ]
+      },
+      {
+        "name": "Central Area",
+        "description": "Heart of Lumiose City featuring Prism Tower",
+        "notable_locations": [
+          "Prism Tower",
+          "Wild Zone 20 (Post-Game)",
+          "South Boulevard",
+          "Battle Courts"
+        ],
+        "shops": [],
+        "facilities": [
+          "Gare de Lumiose (Train Station)",
+          "Taxi Services"
+        ]
+      }
+    ],
+    "key_buildings": [
+      {
+        "name": "Hotel Z",
+        "district": "Vert District",
+        "owner": "AZ",
+        "description": "Player's home base and Team MZ headquarters. Room 202 serves as player quarters.",
+        "residents": [
+          "AZ",
+          "Urbain/Taunie",
+          "Player"
+        ]
+      },
+      {
+        "name": "Looker Bureau",
+        "district": "Rouge District",
+        "owner": "Emma",
+        "description": "Detective agency where Side Missions are assigned",
+        "services": [
+          "Side Mission assignments"
+        ]
+      },
+      {
+        "name": "Quasartico Inc.",
+        "district": "Magenta District",
+        "owner": "Vinnie",
+        "description": "Corporation leading urban redevelopment, monitors Rogue Mega Evolutions",
+        "services": [
+          "Mega Stone shop",
+          "Mega Shard exchange"
+        ]
+      },
+      {
+        "name": "Pokemon Research Lab",
+        "district": "Vert District (South Boulevard)",
+        "researcher": "Mable",
+        "description": "Research facility offering rewards for Pokedex completion milestones",
+        "services": [
+          "Mable's Research rewards",
+          "TM distribution"
+        ]
+      },
+      {
+        "name": "Racine Construction",
+        "district": "Jaune District",
+        "owner": "Tarragon",
+        "description": "Construction company where Colorful Screws can be traded for Canari Plushes",
+        "services": [
+          "Canari Plush upgrades"
+        ]
+      },
+      {
+        "name": "Stone Emporium",
+        "district": "Vert District (Vernal Avenue)",
+        "description": "Shop selling Mega Stones and evolution stones",
+        "services": [
+          "Mega Stone sales",
+          "Evolution stone sales"
+        ]
+      },
+      {
+        "name": "Prism Tower",
+        "district": "Central Area",
+        "description": "Iconic tower containing Ange device; destroyed during main story climax",
+        "significance": "Main story climax location, becomes Wild Zone 20 ruins post-game"
+      }
+    ],
+    "special_areas": [
+      {
+        "name": "Lumiose Sewers",
+        "unlock": "Side Mission 57: The Camerupt Entrepreneur",
+        "description": "Underground sewer system with multiple entry points",
+        "pokemon": [
+          "Various water and poison types"
+        ],
+        "entry_points": [
+          "Fountain near South Boulevard and Bleu Street",
+          "Two other locations accessible post-unlock"
+        ]
+      },
+      {
+        "name": "Battle Zones",
+        "availability": "Night only",
+        "description": "Areas where Z-A Royale battles take place; change locations throughout the city",
+        "features": [
+          "Trainer battles",
+          "Ticket Point accumulation",
+          "Prize Medal collection"
+        ]
+      },
+      {
+        "name": "Rooftops",
+        "accessibility": "Ladders and Holovators",
+        "description": "Elevated areas accessible via ladders; some Wild Zones extend onto rooftops",
+        "features": [
+          "Shortcut paths",
+          "Hidden items",
+          "Roto-Glide traversal"
+        ]
+      }
+    ]
+  },
+  "characters": {
+    "main_characters": [
+      {
+        "name": "Player Character",
+        "role": "Protagonist",
+        "affiliation": "Team MZ",
+        "starter_choice": [
+          "Chikorita",
+          "Tepig",
+          "Totodile"
+        ],
+        "description": "New arrival to Lumiose City who becomes a rising star in Z-A Royale"
+      },
+      {
+        "name": "Urbain/Taunie",
+        "role": "Rival and Friend",
+        "affiliation": "Team MZ",
+        "description": "Player's guide and rival; appearance depends on player character choice. Lives and works at Hotel Z.",
+        "partner_pokemon": "Three starters player didn't choose"
+      },
+      {
+        "name": "AZ",
+        "role": "Hotel Z Owner",
+        "age": "Claims to be 3,000 years old",
+        "height": "Over 9 feet tall",
+        "partner_pokemon": "Eternal Flower Floette (black flower)",
+        "description": "Mysterious owner of Hotel Z with deep knowledge of Mega Evolution history. Built Ange device 1,000 years ago."
+      },
+      {
+        "name": "Emma",
+        "role": "Detective",
+        "workplace": "Looker Bureau",
+        "description": "Assigns Side Missions to help citizens of Lumiose City"
+      },
+      {
+        "name": "Vinnie",
+        "role": "Quasartico Inc. Executive",
+        "affiliation": "Quasartico Inc.",
+        "description": "Monitors Rogue Mega Evolution phenomenon and coordinates Team MZ's response"
+      },
+      {
+        "name": "Naveen",
+        "role": "Team MZ Member",
+        "description": "Fellow Team MZ member and friend, specializes in Dark-type Pokemon"
+      },
+      {
+        "name": "Lida",
+        "role": "Team MZ Member",
+        "description": "Fellow Team MZ member specializing in Water and Ice-type Pokemon"
+      },
+      {
+        "name": "Mable",
+        "role": "Pokemon Researcher",
+        "affiliation": "Pokemon Research Lab",
+        "past": "Former Team Flare member",
+        "description": "Rewards players for Pokedex completion milestones"
+      }
+    ],
+    "rivals_and_opponents": [
+      {
+        "name": "Zach",
+        "rank": "Y Rank",
+        "level": "8-9",
+        "specialty": "Mixed types"
+      },
+      {
+        "name": "Yvon",
+        "rank": "X Rank",
+        "level": "15-16",
+        "specialty": "Fairy types"
+      },
+      {
+        "name": "Xavi",
+        "rank": "W Rank",
+        "level": "20-21",
+        "specialty": "Mixed types"
+      },
+      {
+        "name": "Rintaro",
+        "rank": "V Rank",
+        "level": 24,
+        "specialty": "Elemental monkeys"
+      },
+      {
+        "name": "Canari",
+        "rank": "E Rank",
+        "level": "37-39",
+        "specialty": "Electric types",
+        "description": "Popular streamer and DYN4MO superfan"
+      },
+      {
+        "name": "Ivor",
+        "rank": "D Rank",
+        "level": "43-45",
+        "specialty": "Varied types"
+      },
+      {
+        "name": "Corbeau",
+        "rank": "C Rank",
+        "level": "47-50",
+        "specialty": "Rust Syndicate boss"
+      },
+      {
+        "name": "Jacinthe",
+        "rank": "B Rank",
+        "level": "52-56",
+        "specialty": "SBC member"
+      },
+      {
+        "name": "Grisham",
+        "rank": "A Rank",
+        "level": "59-63",
+        "specialty": "Mysterious opponent"
+      },
+      {
+        "name": "Josee",
+        "rank": "Non-ranked",
+        "specialty": "Fighting types",
+        "description": "Leader of Fist of Justice"
+      },
+      {
+        "name": "Tarragon",
+        "rank": "Non-ranked",
+        "affiliation": "Racine Construction",
+        "specialty": "Ground types"
+      }
+    ],
+    "legendary_pokemon_encounters": [
+      {
+        "name": "Zygarde",
+        "forms": [
+          "10% Forme",
+          "50% Forme",
+          "Complete Forme",
+          "Mega Zygarde"
+        ],
+        "role": "Protector of balance, helps defeat Ange",
+        "encounter": "Main Mission 9 (first encounter), Main Mission 37 (Complete Forme), Main Mission 42 (capture)",
+        "description": "Made up of cell-like components; changes form based on gathered components"
+      },
+      {
+        "name": "Xerneas",
+        "type": [
+          "Fairy"
+        ],
+        "role": "The one that gives",
+        "encounter": "Main Mission 40",
+        "description": "Legendary Pokemon drawn to Lumiose City by Ange's activation"
+      },
+      {
+        "name": "Yveltal",
+        "type": [
+          "Dark",
+          "Flying"
+        ],
+        "role": "The one that takes",
+        "encounter": "Main Mission 41",
+        "description": "Legendary Pokemon drawn to Lumiose City by Ange's activation"
+      }
+    ]
+  },
+  "tips_and_strategies": {
+    "mega_evolution_tips": [
+      "Collect Mega Power orbs dropped by Mega Evolved Pokemon to fill your Mega Ring meter",
+      "Mega Evolution is temporary - use it strategically during tough battles",
+      "Plus Moves drain Mega Ring meter but deal enhanced damage",
+      "Mega Evolved Pokemon have all moves automatically enhanced to Plus Moves",
+      "Defeat Rogue Mega Pokemon to obtain their Mega Stones",
+      "Visit Stone Emporium and Quasartico Inc. to purchase additional Mega Stones",
+      "Trade Mega Shards at Quasartico Inc. for specific Mega Stones"
+    ],
+    "battle_tips": [
+      "Real-time battles allow free movement - dodge enemy attacks by moving around",
+      "Use Y button to dive/roll and avoid attacks",
+      "Moves have cooldowns - manage timing carefully",
+      "Sneak up behind wild Pokemon for First Strike bonus damage",
+      "Switch Pokemon during battle to heal your main attacker with items",
+      "Type advantages are crucial - build a balanced team",
+      "Alpha Pokemon are stronger but give better rewards"
+    ],
+    "z_a_royale_tips": [
+      "Battle only occurs at night - rest on benches to change time",
+      "Complete Bonus Card objectives for extra points",
+      "Collect Prize Medals from defeated trainers",
+      "Losing a battle costs you half your accumulated Prize Medals",
+      "Return to your rival between battles to heal Pokemon for free",
+      "Higher ranks require more Ticket Points for promotion matches"
+    ],
+    "catching_tips": [
+      "Lower Pokemon HP before attempting capture",
+      "You have a brief window to catch Pokemon at 0 HP before they faint",
+      "Crouch (Left Thumbstick press) to sneak up on Pokemon",
+      "Hide in tall grass or behind objects to avoid detection",
+      "Day/night cycle affects which Pokemon spawn",
+      "Some Pokemon only spawn during specific weather conditions",
+      "Complete Wild Zones to unlock 5-10% chance for random Alpha spawns"
+    ],
+    "progression_tips": [
+      "Complete Mable's Research tasks for TMs and item rewards",
+      "Collect Colorful Screws from scaffoldings to trade for Canari Plushes",
+      "Canari Plushes boost EXP, money, and provide other passive effects",
+      "Unlock Holovators through specific Side Missions for fast vertical travel",
+      "Roto-Glide unlocks in Main Mission 15 for rooftop traversal",
+      "Side Missions often reward rare items and Pokemon",
+      "Restaurant battles provide unlimited training opportunities"
+    ],
+    "post_game_content": [
+      "Infinite Z-A Royale offers endless battles and rewards",
+      "Wild Zone 20 contains all starter Pokemon and highest-level Pokemon",
+      "Catch Xerneas and Yveltal in post-game missions",
+      "Challenge Zygarde in all three Formes to capture it",
+      "Complete remaining Side Missions for rare items",
+      "100% Wild Zone completion unlocks random Alpha spawns",
+      "Battle Lysandre after capturing Xerneas and Yveltal"
+    ]
+  }
+}
